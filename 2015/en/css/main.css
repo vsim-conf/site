@@ -573,7 +573,7 @@ h4 {
 /* SUBSCRIBE */
 
 #subscribe {
-	background:url(../img/subscribe-bg.png) bottom center no-repeat fixed;
+	background:none; /* subscribe-bg.png never existed */
 	padding:50px 0;
 	background-size:cover;
 	-webkit-background-size:cover;
