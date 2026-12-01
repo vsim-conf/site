@@ -17,15 +17,15 @@
         
 
         <!-- CSS -->
-        <link rel="stylesheet" href="css/bootstrap.css">
-        <link rel="stylesheet" href="css/font-awesome.min.css">
-        <link rel="stylesheet" href="css/jquery.countdown.css">
-        <link rel="stylesheet" href="css/magnific-popup.css">
-        <link rel="stylesheet" href="css/flipCard.css">
-        <link rel="stylesheet" href="css/owl.carousel.css">
-        <link rel="stylesheet" href="css/owl.theme.css">
+        <link rel="stylesheet" href="/common/vendor/css/bootstrap.css">
+        <link rel="stylesheet" href="/common/vendor/css/font-awesome.min.css">
+        <link rel="stylesheet" href="/common/vendor/css/jquery.countdown.css">
+        <link rel="stylesheet" href="/common/vendor/css/magnific-popup.css">
+        <link rel="stylesheet" href="/common/vendor/css/flipCard.css">
+        <link rel="stylesheet" href="/common/vendor/css/owl.carousel.css">
+        <link rel="stylesheet" href="/common/vendor/css/owl.theme.css">
         <link rel="stylesheet" href="css/main.css">
-        <link rel="stylesheet" href="css/color/green.css"><!-- Choose your color, green, blue, yellow, red, darkblue, purple -->
+        <!-- vsim:color (theme: green, blue, yellow, red, darkblue, purple) --><link rel="stylesheet" href="/common/colors/green.css"><!-- /vsim:color -->
 
 
         <!-- Font -->
@@ -65,13 +65,13 @@
     
             <div class="collapse navbar-collapse" id="nav">
               <ul class="nav navbar-nav navbar-right uppercase">
-                <li><a data-scroll href="#speakers">Organizers</a></li>
-                <li><a data-scroll href="#overview">Concept</a></li>
-                <li><a data-scroll href="#testimonial">Committee</a></li>
-                <li><a data-scroll href="#schedule">Program</a></li>
-                <li><a data-scroll href="#contact">Accommodation</a></li>
-                <li><a data-scroll href="#faq-gallery">Topics</a></li>
-                <li><a data-scroll href="#venue">Contacts</a></li>				
+                <li><a data-scroll href="#organizers">Organizers</a></li>
+                <li><a data-scroll href="#concept">Concept</a></li>
+                <li><a data-scroll href="#committee">Committee</a></li>
+                <li><a data-scroll href="#program">Program</a></li>
+                <li><a data-scroll href="#accommodation">Accommodation</a></li>
+                <li><a data-scroll href="#topics-gallery">Topics</a></li>
+                <li><a data-scroll href="#contacts">Contacts</a></li>				
 				<li><a data-scroll href="#archive">Archive</a></li>
                 <li><a data-scroll href="https://bit.ly/vsim-conf">Apply</a></li>
               </ul>
@@ -86,9 +86,9 @@
                 <div class="container">
                     <div class="row">
                     	<div class="col-lg-8 col-lg-offset-2 text-center">
-							<h4>XIX International & Interdisciplinary Scientific Conference</h4>
-                     	    <h1 class="uppercase">vanguard scientific instruments in management '2026</h1>
-                            <h3>08 September - 14 September 2026</h3>
+							<h4><span data-vsim-field="edition">XIX</span> International & Interdisciplinary Scientific Conference</h4>
+                     	    <h1 class="uppercase">vanguard scientific instruments in management '<span data-vsim-field="year">2026</span></h1>
+                            <h3 data-vsim-field="dates">08 September - 14 September 2026</h3>
 							<h3>Ravda, BULGARIA</h3>
                             <h3>Black Sea Coast</h3>                             
                             <H3>OR <b>Online at the following URL</b></H3>
@@ -97,7 +97,7 @@
                         
                         <div class="col-md-4 col-lg-4 col-md-offset-4 text-center">
                             <div data-vsim="playlist"></div>
-                            <div id="countdown"></div>
+                            <div id="countdown" data-until="2026-09-09T09:00:00"></div><!-- countdown target: data-until (local time); after it passes it shows zeros -->
 						</div>
 <!--						
                         <div>
@@ -110,7 +110,7 @@
         </section>
        
                 <!-- ORGANIZERS -->
-        <section id="speakers">
+        <section id="organizers">
         	<div class="container">
             	<div class="row">
                 	<div class="col-lg-10 col-lg-offset-1">
@@ -120,7 +120,7 @@
 
 							<!-- speaker 7 -->
 <!--
-                            <div class="speaker col-xs-0 col-sm-3 col-md-3 col-lg-3">
+                            <div class="organizer col-xs-0 col-sm-3 col-md-3 col-lg-3">
                                 <figure>
                                     <img src="img/place-hold.png" alt="">
                                 </figure>
@@ -130,7 +130,7 @@
                             </div>
 -->
                             <!-- speaker 1 -->
-                        	<div class="speaker col-xs-12 col-sm-3 col-md-3 col-lg-3">
+                        	<div class="organizer col-xs-12 col-sm-3 col-md-3 col-lg-3">
                                 <figure>
                                     <img class="img-responsive" src="img/speaker1.png" alt="">
                                 	<figcaption>
@@ -145,7 +145,7 @@
                             </div>
                             
                             <!-- speaker 2 -->
-                            <div class="speaker col-xs-12 col-sm-3 col-md-3 col-lg-3">
+                            <div class="organizer col-xs-12 col-sm-3 col-md-3 col-lg-3">
 							    <figure>
                                     <img class="img-responsive" src="img/speaker2.png" alt="">
                                 	<figcaption>
@@ -164,7 +164,7 @@
                             </div>
 
 							<!-- speaker 7 -->
-                            <div class="speaker col-xs-12 col-sm-3 col-md-3 col-lg-3">
+                            <div class="organizer col-xs-12 col-sm-3 col-md-3 col-lg-3">
                                 <figure>
                                     <img class="img-responsive" src="img/speaker8.png" alt="">
                                 	<figcaption>
@@ -187,7 +187,7 @@
 
 						<!-- speaker 3 -->
 
-							<div class="speaker col-xs-6 col-sm-6 col-md-2 col-lg-2">
+							<div class="organizer col-xs-6 col-sm-6 col-md-2 col-lg-2">
                                 <figure>
                                     <img class="img-responsive" src="https://gaftim.com/wp-content/uploads/2023/10/logo-footer.png" alt="">
                                 	<figcaption>
@@ -203,7 +203,7 @@
 						<!-- speaker 99 -->
 	
 							
-							<div class="speaker col-xs-6 col-sm-6 col-md-2 col-lg-2">
+							<div class="organizer col-xs-6 col-sm-6 col-md-2 col-lg-2">
                                 <figure>
                                     <img class="img-responsive" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyK1Xmnrhw55iMQ1PCcZAk9cOh2Uug2jix6g&s" alt="">
                                 	<figcaption>
@@ -218,7 +218,7 @@
                             </div>
 							
 							<!--
-                            <div class="speaker col-xs-6 col-sm-6 col-md-2 col-lg-2">
+                            <div class="organizer col-xs-6 col-sm-6 col-md-2 col-lg-2">
                                 <figure>
                                     <img class="img-responsive" src="img/speaker3.png" alt="">
                                 	<figcaption>
@@ -235,7 +235,7 @@
 
 							
                             <!-- speaker 4 -->
-                            <div class="speaker col-xs-6 col-sm-6 col-md-2 col-lg-2">
+                            <div class="organizer col-xs-6 col-sm-6 col-md-2 col-lg-2">
                                 <figure>
                                     <img class="img-responsive" src="https://images.crunchbase.com/image/upload/c_pad,h_170,w_170,f_auto,b_white,q_auto:eco,dpr_1/bsmq8rbdsnijtp9hbtg5" alt="">
                                 	<figcaption>
@@ -254,7 +254,7 @@
                             </div>
                             
                             <!-- speaker 5 -->
-                            <!--<div class="speaker col-xs-6 col-sm-6 col-md-2 col-lg-2">
+                            <!--<div class="organizer col-xs-6 col-sm-6 col-md-2 col-lg-2">
                                 <figure>
                                     <img class="img-responsive" src="img/speaker5.png" alt="">
                                 	<figcaption>
@@ -273,7 +273,7 @@
                             </div>-->
 							
 							<!-- speaker 6 -->
-                            <div class="speaker col-xs-6 col-sm-6 col-md-2 col-lg-2">
+                            <div class="organizer col-xs-6 col-sm-6 col-md-2 col-lg-2">
                                 <figure>
                                     <img class="img-responsive" src="img/speaker9.png" alt="">
                                 	<figcaption>
@@ -291,7 +291,7 @@
                             </div>
                             
                             <!-- speaker 7 -->
-                            <!-- <div class="speaker col-xs-6 col-sm-6 col-md-2 col-lg-2">
+                            <!-- <div class="organizer col-xs-6 col-sm-6 col-md-2 col-lg-2">
                                 <figure>
                                     <img class="img-responsive" src="img/speaker10.png" alt="">
                                 	<figcaption>
@@ -305,7 +305,7 @@
                                 <span class="title">Department of Management, UNWE</span>
                             </div>-->
 
-                            <div class="speaker col-xs-6 col-sm-6 col-md-2 col-lg-2">
+                            <div class="organizer col-xs-6 col-sm-6 col-md-2 col-lg-2">
                                 <figure>
                                     <img class="img-responsive" src="https://images.squarespace-cdn.com/content/v1/6109b761f3da84428b79da5c/4f057a41-7389-48ce-bb9d-6d74d620b6b7/humanityplusemail.png" alt="">
                                 	<figcaption>
@@ -322,7 +322,7 @@
 							
 
 							<!-- speaker 8 -->
-                            <div class="speaker col-xs-6 col-sm-6 col-md-2 col-lg-2">
+                            <div class="organizer col-xs-6 col-sm-6 col-md-2 col-lg-2">
                                 <figure>
                                     <img class="img-responsive" src="img/speaker6.png" alt="">
                                 	<figcaption>
@@ -343,7 +343,7 @@
         </section>
 
         <!-- OVERVIEW -->
-        <section id="overview">
+        <section id="concept">
         	<div class="container">
             	<div class="row">
                 	<div class="col-lg-10 col-lg-offset-1 text-center">
@@ -369,7 +369,7 @@
                     <div class="col-md-3 col-lg-3">
                     	<i class="fa fa-3x fa-building-o"></i>
                     	<h4>Publication</h4>
-                        <p>Some of the proceedings of the conference, the ones with the most vanguard spirit and with the high scientific level will be published as articles in a volume of the electronic journal “VANGUARD SCIENTIFIC INSTRUMENTS IN MANAGEMENT” (ISSN 1314-0582) on the specially designed website <a href="https://vsim-journal.info">https://vsim-journal.info</a>. After the end of the conference the authors, selected for publishing will be specifically notified if their texts are also accepted for publishing in a special issue, indexed in Scopus. The authors are expected to submit full texts of the papers in english shortly after the conference (around 30 November).</p>
+                        <p>Some of the proceedings of the conference, the ones with the most vanguard spirit and with the high scientific level will be published as articles in a volume of the electronic journal “VANGUARD SCIENTIFIC INSTRUMENTS IN MANAGEMENT” (ISSN 1314-0582) on the specially designed website <a href="https://vsim-journal.info">https://vsim-journal.info</a>. After the end of the conference the authors, selected for publishing will be specifically notified if their texts are also accepted for publishing in a special issue, indexed in Scopus. The authors are expected to submit full texts of the papers in english shortly after the conference (around <span data-vsim-field="deadline-fullpaper">30 November</span>).</p>
                     </div>
                     
                     <div class="col-md-3 col-lg-3">
@@ -381,12 +381,12 @@
 					<div class="col-md-3 col-lg-3">
                     	<i class="fa fa-3x fa-plane"></i>
                     	<h4>Application</h4>
-                        <p>We are expecting your applications at <a href="https://bit.ly/vsim-conf">https://bit.ly/vsim-conf </a> no later than 15 August and it should contain at least the following information: title of the paper, key words, authors, contact information. Participants who would need an invitation to obtain visa for EU should additionally contact us (no later than 30. June). The participation fee is €100. Additional payment after the conference  would be required for the papers selected to be published in the special issue. Deadline for payment is 31. August at the bank account of the conference, (please click on the box below).</p>			<div class="card-container">
+                        <p>We are expecting your applications at <a href="https://bit.ly/vsim-conf">https://bit.ly/vsim-conf </a> no later than <span data-vsim-field="deadline-application">15 August</span> and it should contain at least the following information: title of the paper, key words, authors, contact information. Participants who would need an invitation to obtain visa for EU should additionally contact us (no later than <span data-vsim-field="deadline-visa">30. June</span>). The participation fee is <span data-vsim-field="fee">€100</span>. Additional payment after the conference  would be required for the papers selected to be published in the special issue. Deadline for payment is <span data-vsim-field="deadline-payment">31. August</span> at the bank account of the conference, (please click on the box below).</p>			<div class="card-container">
 								<div class="card click price-table" data-direction="right">
 									<!-- front -->
 									<div class="front price-table-header">
 										<p>Conference fee per attendant</p>
-										<h2 class="uppercase">&#8364;100</h2>
+										<h2 class="uppercase" data-vsim-field="fee">&#8364;100</h2>
 										<p>Click here for bank payment details</p>
 										<p></p>
 										<p></p>
@@ -414,11 +414,11 @@
 		</section>            
 
 		<!-- COMMITTEE -->
-        <section id="testimonial" >
+        <section id="committee" >
         	<div class="container">
             	<div class="row">
                 	<div class="col-lg-10 col-lg-offset-1">
-                        <div id="quote" class="owl-carousel owl-theme">
+                        <div id="committee-carousel" class="owl-carousel owl-theme">
 							<div class="item text-left">
 									<h4 class="uppercase">Conference committee</h4>							       	
 									<div class="col-md-6 col-lg-6">
@@ -474,7 +474,7 @@
         </section>
 		
         <!-- SCHEDULE -->
-        <section id="schedule">
+        <section id="program">
         	<div class="container">
             	<div class="row">
                 	<div class="col-lg-12 col-lg-offset-0">
@@ -486,9 +486,10 @@
                         <a href="posters.html"> See the posters here... </a><br>
 
 						</h3>
-                        <h4> To download the programme in .txt file, click here <button onclick="download(text, 'schedule.txt', 'text/plain')">Download</button></h4>
+                        <h4 class="program-downloads">Download the program: <a class="button-dark" href="#" data-vsim-download="txt">Program (.txt)</a> <a class="button-dark" href="#" data-vsim-download="csv">Program (.csv)</a></h4>
                         
-                        <div id="days" class="owl-carousel">
+                        <!-- vsim:program (generated by the "Publish program" action; edit freely afterwards) -->
+                        <div id="program-days" class="owl-carousel">
                         	
                             <div class="item uppercase">
                             	<h4 class="uppercase hidden-xs">tuesday</h4>
@@ -526,9 +527,9 @@
 				            </div>
 				    </div>
 
-                        <div id="timetable" class="owl-carousel owl-theme">
+                        <div id="program-timetable" class="owl-carousel owl-theme">
 						<!-- DAY 1 -->
-                            <div id="day1" class="item">
+                            <div id="program-day-1" class="item">
                             
                                 <div class="event">
                                     <div class="event-inner">
@@ -593,7 +594,7 @@
                             </div>
                             
                             <!-- DAY 2 -->
-                            <div id="day2" class="item">
+                            <div id="program-day-2" class="item">
                             
                                 <div class="event">
                                     <div class="event-inner">
@@ -691,7 +692,7 @@
                             </div>
 
                             <!-- DAY 3 -->
-                            <div id="day3" class="item">
+                            <div id="program-day-3" class="item">
                             
                                 <div class="event">
                                     <div class="event-inner">
@@ -794,7 +795,7 @@
                             </div>
 
                             <!-- DAY 4 -->
-                            <div id="day4" class="item">
+                            <div id="program-day-4" class="item">
                             
                                 <div class="event">
                                     <div class="event-inner">
@@ -891,7 +892,7 @@
                             </div>
 
 							<!-- DAY 5 -->
-                            <div id="day5" class="item">
+                            <div id="program-day-5" class="item">
                             
                                 <div class="event">
                                     <div class="event-inner">
@@ -986,7 +987,7 @@
                                 </div>
                             </div>
 							<!-- DAY 6 -->
-                            <div id="day6" class="item">
+                            <div id="program-day-6" class="item">
                             
                                 <div class="event">
                                     <div class="event-inner">
@@ -1090,7 +1091,7 @@
                             </div>
 
                             <!-- DAY 7 -->
-                            <div id="day7" class="item">
+                            <div id="program-day-7" class="item">
                            
                                 <div class="event">
                                     <div class="event-inner">
@@ -1155,6 +1156,7 @@
                                                        
                             							
                         </div>
+                        <!-- /vsim:program -->
                         
                     </div>
                 </div>                
@@ -1162,24 +1164,26 @@
         </section>
 
  		<!-- ACCOMODATION -->
-        <section id="contact">
+        <section id="accommodation">
         	
              <!-- map -->
-            <div id="gmap_canvas" data-vsim="map"></div>
+            <div id="accommodation-map" data-vsim="map"></div>
             
             <div class="container">
             	<div class="row">
                 	<div class="col-md-5 col-lg-5 col-md-offset-0">
-                    	<div class="contact">
+                    	<div class="accommodation-info">
                         		<h2 class="uppercase">Accomodation</h2>
 								<p>All events of the conference will be held at the<br>
 								<a href="https://maps.google.com/?q=42.643418,27.679839"> UNWE Study &amp; Relaxation Center</a> in Ravda, approx. <br> 30 km. north of Burgas at the Black Sea Coast. <br>
 								The best travel option is to fly to Burgas International <br> Airport. On your request you will receive more details on <br>
 								transportation from Sofia and/or Burgas to Ravda.<br>For your convenience <!--the front desk of the venue would accept payment by pos terminal (only) and would issue invoce on request<br>-->here is the contact information of some nearby 
 								hotels (also click on the links),<br> and of course every participant should find the best suitable accommodation for him/herself.<br>
+								<!-- vsim:accommodation-links -->
 								<a href="https://www.booking.com/searchresults.html?ss=Ravda&ssne=Ravda&ssne_untouched=Ravda&efdco=1&label=gen173nr-1FCAEoggI46AdIM1gEaBeIAQGYATG4ARnIAQ_YAQHoAQH4AQKIAgGoAgO4Auew3q4GwAIB0gIkYWVhNmUxOWUtNjY2Yy00ODQ0LWE1ZTctNTRmYTlkZjY1NzQ32AIF4AIB&aid=304142&lang=en-us&sb=1&src_elem=sb&src=searchresults&dest_id=-837734&dest_type=city&checkin=2026-09-08&checkout=2026-09-14&group_adults=1&no_rooms=1&group_children=0">Booking.com / Ravda / September </a><br>
 								<a href="https://bg.airbnb.com/s/Ravda--Bulgaria/homes?refinement_paths%5B%5D=%2Fhomes&flexible_trip_lengths%5B%5D=one_week&monthly_start_date=2025-07-01&monthly_length=3&monthly_end_date=2025-10-01&price_filter_input_type=0&channel=EXPLORE&query=Ravda%2C%20Bulgaria&place_id=ChIJaYTkfsyYpkAR4OYOzRSgAAo&date_picker_type=calendar&adults=1&source=structured_search_input_header&search_type=unknown&search_mode=regular_search&price_filter_num_nights=5&checkin=2026-09-08&checkout=2026-09-14">AirBnB / Ravda / September</a><br>
 								<a href="https://www.trivago.bg/en-US/lm/hotels-ravda-bulgaria?search=200-69163;dr-20260908-20260914-s;rc-1-1">Trivago / Ravda / September</a><br>
+								<!-- /vsim:accommodation-links -->
 								
 								<p class="address">
 								<i class="fa fa-2x fa-map-marker fa-inverse"></i>
@@ -1196,23 +1200,23 @@
         </section> 
     
 		<!-- TOPICS and GALLERY -->
-		<section id="faq-gallery">
+		<section id="topics-gallery">
         	<div class="container">
             	<div class="row">
                     <div class="col-md-6 col-lg-6">
-                        <div class="panel-group" id="faq">
+                        <div class="panel-group" id="topics">
                           <h3 class="uppercase">Topical directions</h3>
                           <p>The ultimate topical directions of the conference will be précised based on the proposed presentations. We are open to any suggestion. So far, the following could be indicated (click to expand):</p>
                           
                           <div class="panel panel-default">
                             <div class="panel-heading">
                               <h4 class="panel-title">
-                                <a data-toggle="collapse" data-parent="#faq" href="#collapseOne" class="collapsed">
+                                <a data-toggle="collapse" data-parent="#topics" href="#topic-1" class="collapsed">
                                   <i class="fa fa-2x fa-plus-circle"></i> Radical longevity and Transhumanism
                                 </a>
                               </h4>
                             </div>
-                            <div id="collapseOne" class="panel-collapse collapse" style="height: 0px;">
+                            <div id="topic-1" class="panel-collapse collapse" style="height: 0px;">
                               <div class="panel-body">
                                 <p class="small">• Contemporary opportunities for longevity and transhumanist’s R&amp;D <br>• Transhumanism: Let’s do it!<br>• Radical Life Extension <br>• Personal Enhancement <br>• Mind Uploading <br>• AI and Transhumanism <br>• Education on Longevity and Transhumanism <br>• Emerging ethical, legal, sociological, technological issues <br>• Vanguard technologies, entrepreneurship and investments</p>
                               </div>
@@ -1222,12 +1226,12 @@
                           <div class="panel panel-default">
                             <div class="panel-heading">
                               <h4 class="panel-title">
-                                <a data-toggle="collapse" data-parent="#faq" href="#collapseTwo" class="collapsed">
+                                <a data-toggle="collapse" data-parent="#topics" href="#topic-2" class="collapsed">
                                   <i class="fa fa-2x fa-plus-circle"></i> BASAGA: active methods of teaching
                                 </a>
                               </h4>
                             </div>
-                            <div id="collapseTwo" class="panel-collapse collapse">
+                            <div id="topic-2" class="panel-collapse collapse">
                               <div class="panel-body">
                                 <p class="small">• Rapid digitalization of Global education <br>• AI in the loop<br>• New educational reality of 21 century <br>• The teacher: from systematization authority to motivational facilitator<br>• Docendo discimus: learning by teaching<br>• The emerging non-paper textbook<br>• E-communications with the trainees<br>• E-education applied in business<br>• The flipped classroom</p>
                               </div>
@@ -1237,12 +1241,12 @@
                           <div class="panel panel-default">
                             <div class="panel-heading">
                               <h4 class="panel-title">
-                                <a data-toggle="collapse" data-parent="#faq" href="#collapseThree" class="collapsed">
+                                <a data-toggle="collapse" data-parent="#topics" href="#topic-3" class="collapsed">
                                   <i class="fa fa-2x fa-plus-circle"></i> BASAGA: Gamefication in management
                                 </a>
                               </h4>
                             </div>
-                            <div id="collapseThree" class="panel-collapse collapse">
+                            <div id="topic-3" class="panel-collapse collapse">
                               <div class="panel-body">
                                 <p class="small">• Gaming layer around the World<br>• Applications of game dynamics<br>• Transforming of work environment to gaming reality<br>• Gamification<br>• Virtual gaming worlds<br>• The business of game development</p>
                               </div>
@@ -1252,12 +1256,12 @@
                           <div class="panel panel-default">
                             <div class="panel-heading">
                               <h4 class="panel-title">
-                                <a data-toggle="collapse" data-parent="#faq" href="#collapseFour" class="collapsed">
+                                <a data-toggle="collapse" data-parent="#topics" href="#topic-4" class="collapsed">
                                   <i class="fa fa-2x fa-plus-circle"></i> Data science and algorithms
                                 </a>
                               </h4>
                             </div>
-                            <div id="collapseFour" class="panel-collapse collapse">
+                            <div id="topic-4" class="panel-collapse collapse">
                               <div class="panel-body">
                                 <p class="small"> • Fuzzy approaches<br>• Chaos theory and fractals<br>• Multi-stage selection<br>• Evolutional algorithms<br>• Neural Networks<br>• Prompt Engineering</p>
                               </div>
@@ -1267,12 +1271,12 @@
                           <div class="panel panel-default">
                             <div class="panel-heading">
                               <h4 class="panel-title">
-                                <a data-toggle="collapse" data-parent="#faq" href="#collapseFive" class="collapsed">
+                                <a data-toggle="collapse" data-parent="#topics" href="#topic-5" class="collapsed">
                                   <i class="fa fa-2x fa-plus-circle"></i> Financial engineering solutions
                                 </a>
                               </h4>
                             </div>
-                            <div id="collapseFive" class="panel-collapse collapse">
+                            <div id="topic-5" class="panel-collapse collapse">
                               <div class="panel-body">
                                 <p class="small">• Models of investors<br>• Automation and AI in investments<br>• Evaluating investment securities<br>• Numerical methods for investment problems<br>• Implementation of efficient investment solutions</p>
                               </div>
@@ -1282,12 +1286,12 @@
                           <div class="panel panel-default">
                             <div class="panel-heading">
                               <h4 class="panel-title">
-                                <a data-toggle="collapse" data-parent="#faq" href="#collapseSix" class="collapsed">
+                                <a data-toggle="collapse" data-parent="#topics" href="#topic-6" class="collapsed">
                                   <i class="fa fa-2x fa-plus-circle"></i> Self-organization and cybernetics in complex systems
                                 </a>
                               </h4>
                             </div>
-                            <div id="collapseSix" class="panel-collapse collapse">
+                            <div id="topic-6" class="panel-collapse collapse">
                               <div class="panel-body">
                                 <p class="small"> • Complex Adaptive Systems<br>• Active and passive adaptivity<br>• Decisions under risk and uncertainty<br>• Automated decision making<br>• Holonization and virtual organizations<br>• Self-perfecting organizations<br>• Business applications of cybernetic theory</p>
                               </div>
@@ -1297,12 +1301,12 @@
                           <div class="panel panel-default">
                             <div class="panel-heading">
                               <h4 class="panel-title">
-                                <a data-toggle="collapse" data-parent="#faq" href="#collapseSeven" class="collapsed">
+                                <a data-toggle="collapse" data-parent="#topics" href="#topic-7" class="collapsed">
                                   <i class="fa fa-2x fa-plus-circle"></i> Current topics in business management
                                 </a>
                               </h4>
                             </div>
-                            <div id="collapseSeven" class="panel-collapse collapse">
+                            <div id="topic-7" class="panel-collapse collapse">
                               <div class="panel-body">
                                 <p class="small">• Methods for business analysis: a new reading<br>• Leadership and emotional intelligence<br>• Vanguard ideas in project and process management<br>• Start-up Evaluation</p>
                               </div>
@@ -1313,10 +1317,11 @@
                     </div>
                     
                     <div class="col-md-6 col-lg-6">
-                    	<div id="gallery">
+                    	<div id="photo-gallery">
                         	<h3>Photos</h3>
                             <p>from past VSIM conferences</p>
                         	<div class="row">
+								<!-- vsim:gallery -->
                             	<a class="image-link col-md-4 col-lg-4" href="img/gallery-img1.png"><img class="img-responsive" src="img/thumb1.png" alt=""></a>
                                 <a class="image-link col-md-4 col-lg-4" href="img/gallery-img2.png"><img class="img-responsive" src="img/thumb2.png" alt=""></a>
                                 <a class="image-link col-md-4 col-lg-4" href="img/gallery-img3.png"><img class="img-responsive" src="img/thumb3.png" alt=""></a>
@@ -1326,6 +1331,7 @@
 								<a class="image-link col-md-4 col-lg-4" href="img/gallery-img7.png"><img class="img-responsive" src="img/thumb7.png" alt=""></a>
 								<a class="image-link col-md-4 col-lg-4" href="img/gallery-img8.png"><img class="img-responsive" src="img/thumb8.png" alt=""></a>
 								<a class="image-link col-md-4 col-lg-4" href="img/gallery-img9.png"><img class="img-responsive" src="img/thumb9.png" alt=""></a>
+								<!-- /vsim:gallery -->
                             </div>
                         </div>
                     </div>
@@ -1334,11 +1340,11 @@
         </section>
 
         <!-- VENUE -->
-        <section id="venue">
+        <section id="contacts">
 			<div class="venue">
             	<div class="container">
 					<div class="row">
-						<div class="venue-address">
+						<div class="contacts-address">
 							<h2 class="uppercase">Contacts</h2>
 							<p>If you have any questions (regarding the travel, accommodation,<br> 
 							visa, etc.) You could contact us. Any additional ideas for the <br>
@@ -1391,18 +1397,19 @@
         </section>
 		
 		<!-- modernizr -->
-        <script src="js/modernizr.custom.00695.js"></script>
-    	<script src="js/jquery-1.11.0.min.js"></script>
-        <script src="js/bootstrap.min.js"></script>
-        <script src="js/jquery.countdown.js"></script>
-        <script src="js/owl.carousel.min.js"></script>
-        <script src="js/jquery.magnific-popup.min.js"></script>
-        <script src="js/jquery.countTo.js"></script>
-        <script src="js/flipCard.js"></script>
-        <script src="js/jquery.stellar.min.js"></script>
-        <script src="js/smooth-scroll.js"></script>
-        <script src="js/retina-1.1.0.min.js"></script>
-        <script src="js/main.js"></script>
+        <script src="/common/vendor/js/modernizr.custom.00695.js"></script>
+    	<script src="/common/vendor/js/jquery-1.11.0.min.js"></script>
+        <script src="/common/vendor/js/bootstrap.min.js"></script>
+        <script src="/common/vendor/js/jquery.countdown.js"></script>
+        <script src="/common/vendor/js/owl.carousel.min.js"></script>
+        <script src="/common/vendor/js/jquery.magnific-popup.min.js"></script>
+        <script src="/common/vendor/js/jquery.countTo.js"></script>
+        <script src="/common/vendor/js/flipCard.js"></script>
+        <script src="/common/vendor/js/jquery.stellar.min.js"></script>
+        <script src="/common/vendor/js/smooth-scroll.js"></script>
+        <script src="/common/vendor/js/retina-1.1.0.min.js"></script>
+        <script src="/common/vsim-main.js"></script>
+        <script src="/common/vsim-program.js"></script>
       	
         <!-- GOOGLE ANALYTICS -->
         <script>
@@ -1416,57 +1423,6 @@
 
 		</script>
 
-      <script>
-// Event schedule downloader, from bace bogo :) and upgraded by Junior
-var text = 'Vanguard Scientific Instruments in Management\n\n'; // Add the title at the beginning
-var text = '';
-var elements = document.querySelectorAll("div[id^='day']");
-
-// Loop through each element
-for (var i = 1; i < elements.length; i++) {
-    // Get the inner text and split it into lines
-    var lines = elements[i].innerText.split('\n');
-    
-    // Add two empty lines before each DAY* line
-    if (i > 1) {
-        text += '\n\n'; // Ensure two empty lines before each DAY* line except for the first one
-    }
-    text += elements[i].id.toUpperCase() + '\n\n'; // Add an additional blank line after the DAY* line
-    
-    // Iterate over each line, trimming it and appending non-empty lines to the text
-    lines.forEach(function(line) {
-        var trimmedLine = line.trim();
-        
-        if (trimmedLine.includes(':')) { // Assuming that ".time" sections include a colon (":")
-            text += '\n'; // Add an additional blank line before every .time section
-        }
-        
-        if (trimmedLine) {  // Only add non-empty lines
-            text += trimmedLine + '\n';
-        }
-    });
-}
-
-function download(data, filename, type) {
-    var file = new Blob([data], {type: type});
-    if (window.navigator.msSaveOrOpenBlob) // IE10+
-        window.navigator.msSaveOrOpenBlob(file, filename);
-    else { // Others
-        var a = document.createElement("a"),
-            url = URL.createObjectURL(file);
-        a.href = url;
-        a.download = filename;
-        document.body.appendChild(a);
-        a.click();
-        setTimeout(function() {
-            document.body.removeChild(a);
-            window.URL.revokeObjectURL(url);  
-        }, 0); 
-    }
-}
-</script>
-
-<!--<script src="js/particle-bg.js" defer></script>-->
 
 
 			<script src="/common/vsim-years.js"></script>

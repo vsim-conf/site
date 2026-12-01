@@ -22,7 +22,6 @@
 		- Preload	
 */
 
-
 /* CORE CSS */
 
 body {
@@ -41,7 +40,7 @@ body {
 }
 
 .navbar-custom .navbar-nav > li > a:hover {
-	color:#008177;
+	color:#2980b9;
 }
 
 .navbar-custom .navbar-toggle {
@@ -49,11 +48,11 @@ body {
 }
 
 .top-nav-collapse {
-	background-color: #00a99d;
+	background-color: #3498db;
 }
 
 .navbar-custom .navbar-toggle .icon-bar {
-	background:#00a99d;
+	background:#3498db;
 }
 
 
@@ -73,62 +72,60 @@ body {
 
 /* OVERVIEW */
 
-#overview h3 {
+#overview h3, #concept h3 {
 	color:#999999;
 }
 
-#overview h3 span {
+#overview h3 span, #concept h3 span {
 	color:#2e2e2e;
 
 }
 
-#overview h4 {
+#overview h4, #concept h4 {
 	margin-bottom:20px;
 }
 
-#overview i {
-	color:#00a99d;
+#overview i, #concept i {
+	color:#3498db;
 }
 
-#overview .lead {
+#overview .lead, #concept .lead {
 	color:#999999;
 }
 
-#overview .fa-circle {
-	color:#00a99d;
+#overview .fa-circle, #concept .fa-circle {
+	color:#3498db;
 }
 
 
 /* SPEAKER */
 
-#speakers {
+#speakers, #organizers {
 	background:#efefef;
 }
 
-.speaker figcaption {
-	background: rgba(0, 169, 157, 0.85);
+.speaker figcaption, .organizer figcaption {
+	background: rgba(52, 152, 219, 0.85);
 	color: #ffffff;
 }
  
-.speaker figcaption h4 {
+.speaker figcaption h4, .organizer figcaption h4 {
 	color:#ffffff;
 }
 
-.speaker figcaption p {
+.speaker figcaption p, .organizer figcaption p {
 	color:#ffffff;
 }
 
-.speaker a,
-.speaker .social a {
+.speaker a, .speaker .social a, .organizer a, .organizer .social a {
 	color:rgba(255, 255, 255, .75);
 }
 
-.speaker a:hover,
-.speaker .social a:hover{
+.speaker a:hover, .speaker .social a:hover, .organizer a:hover, .organizer .social a:hover {
 	color:rgba(255, 255, 255, 1);
 }
 
-.speaker .title {
+.speaker .title, .organizer .title {
 	color:#888888;
 }
 
@@ -141,11 +138,11 @@ body {
 }
 
 #speaker-detail h3 {
-	color:#00a99d;
+	color:#3498db;
 }
 
 #speaker-detail a {
-	color:#00a99d;
+	color:#3498db;
 }
 
 #speaker-detail i {
@@ -156,12 +153,12 @@ body {
 /* SCHEDULE */
 
 .event h3 {
-	color:#00a99d;
+	color:#3498db;
 }
 
 .event .icon {
 	color:#ffffff;
-	background:#00a99d;
+	background:#3498db;
 }
 
 .event .description {
@@ -172,43 +169,42 @@ body {
 
 /* Schedule Pagination */
 
-#days .item {
+#days .item, #program-days .item {
 	background:#efefef;
 }
 
-#days .item:hover,
-#days .item:active {
+#days .item:hover, #days .item:active, #program-days .item:hover, #program-days .item:active {
 	color:#ffffff;
-	background:#00a99d;
+	background:#3498db;
 }
 
 /* VENUE */
 
-.venue-address {
+.venue-address, .contacts-address {
 	color:#ffffff;
-	background:rgba(0, 169, 157, 0.85);
+	background:rgba(52, 152, 219, 0.85);
 }
 
-#venue h3 {
-	color:#00a99d;
+#venue h3, #contacts h3 {
+	color:#3498db;
 }
 
-#venue .venue-address h2 {
+#venue .venue-address h2, #contacts .contacts-address h2 {
 	color:#ffffff;
 }
 
-#venue i {
-	color:#00a99d;
+#venue i, #contacts i {
+	color:#3498db;
 }
 
-#venue .fa-inverse {
+#venue .fa-inverse, #contacts .fa-inverse {
 	color:#ffffff;
 }
 
 
 /* TESTIMONIAL */
 
-#testimonial {
+#testimonial, #committee {
 	color:#ffffff;
 }
 
@@ -234,12 +230,12 @@ body {
 
 /* FAQ - GALLERY */
 
-#faq-gallery {
+#faq-gallery, #topics-gallery {
 	background:#ececec;
 }
 
-#faq i {
-	color:#00a99d;
+#faq i, #topics i {
+	color:#3498db;
 }
 
 /* REGISTER */
@@ -251,7 +247,7 @@ body {
 
 .price-table-header {
 	color:#ffffff;
-	background:#00a99d;
+	background:#3498db;
 }
 
 .price-table-description {
@@ -264,7 +260,7 @@ body {
 
 .price-table-description .stripe {
 	color:#ffffff;
-	background:#00a99d;
+	background:#3498db;
 }
 
 
@@ -277,13 +273,13 @@ body {
 
 /* CONTACT */
 
-.contact {
+.contact, .accommodation-info {
 	color:#ffffff;
-	background:rgba(0, 169, 157, 0.85);
+	background:rgba(52, 152, 219, 0.85);
 }
 
 .social .fa-inverse {
-	color:#00a99d;
+	color:#3498db;
 }
 
 .social a {
@@ -337,19 +333,19 @@ select {
 
 .button-light:hover,
 .button-light:active {
-	color: #00a99d;
+	color: #3498db;
 	background: #ffffff;
 }
 
 .button-dark {
 	color: #ffffff;
-	background:#00a99d;
+	background:#3498db;
 }
 
 .button-dark:hover,
 .button-dark:active {
 	color: #ffffff;
-	background: #008177;
+	background: #2980b9;
 }
 
 
@@ -363,11 +359,11 @@ select {
   border-top: 1.1em solid rgba(255, 255, 255, 0.2);
   border-right: 1.1em solid rgba(255, 255, 255, 0.2);
   border-bottom: 1.1em solid rgba(255, 255, 255, 0.2);
-  border-left: 1.1em solid #00a99d;
+  border-left: 1.1em solid #3498db;
 }
 
 
 /* magnific popup */
 .mfp-bg {
-	background:#00a99d;
+	background:#3498db;
 }

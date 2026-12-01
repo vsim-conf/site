@@ -28,11 +28,11 @@
 
 @font-face {
     font-family: 'sinkin_sans200_x_light';
-    src: url('../fonts/texgyreadventor-regular-webfont.eot');
-    src: url('../fonts/texgyreadventor-regular-webfont.eot?#iefix') format('embedded-opentype'),
-         url('../fonts/texgyreadventor-regular-webfont.woff') format('woff'),
-         url('../fonts/texgyreadventor-regular-webfont.ttf') format('truetype'),
-         url('../fonts/texgyreadventor-regular-webfont.svg#texgyreadventor-regular-webfont') format('svg');
+    src: url('/common/vendor/fonts/texgyreadventor-regular-webfont.eot');
+    src: url('/common/vendor/fonts/texgyreadventor-regular-webfont.eot?#iefix') format('embedded-opentype'),
+         url('/common/vendor/fonts/texgyreadventor-regular-webfont.woff') format('woff'),
+         url('/common/vendor/fonts/texgyreadventor-regular-webfont.ttf') format('truetype'),
+         url('/common/vendor/fonts/texgyreadventor-regular-webfont.svg#texgyreadventor-regular-webfont') format('svg');
     font-weight: normal;
     font-style: normal;
 
@@ -40,11 +40,11 @@
 
 @font-face {
     font-family: 'sinkin_sans300_light';
-    src: url('../fonts/texgyreadventor-regular-webfont.eot');
-    src: url('../fonts/texgyreadventor-regular-webfont.eot?#iefix') format('embedded-opentype'),
-         url('../fonts/texgyreadventor-regular-webfont.woff') format('woff'),
-         url('../fonts/texgyreadventor-regular-webfont.ttf') format('truetype'),
-         url('../fonts/texgyreadventor-regular-webfont.svg#sinkin_sans300_light') format('svg');
+    src: url('/common/vendor/fonts/texgyreadventor-regular-webfont.eot');
+    src: url('/common/vendor/fonts/texgyreadventor-regular-webfont.eot?#iefix') format('embedded-opentype'),
+         url('/common/vendor/fonts/texgyreadventor-regular-webfont.woff') format('woff'),
+         url('/common/vendor/fonts/texgyreadventor-regular-webfont.ttf') format('truetype'),
+         url('/common/vendor/fonts/texgyreadventor-regular-webfont.svg#sinkin_sans300_light') format('svg');
     font-weight: normal;
     font-style: normal;
 
@@ -52,11 +52,11 @@
 
 @font-face {
     font-family: 'sinkin_sans400_regular';
-    src: url('../fonts/texgyreadventor-regular-webfont.eot');
-    src: url('../fonts/texgyreadventor-regular-webfont.eot?#iefix') format('embedded-opentype'),
-         url('../fonts/texgyreadventor-regular-webfont.woff') format('woff'),
-         url('../fonts/texgyreadventor-regular-webfont.ttf') format('truetype'),
-         url('../fonts/texgyreadventor-regular-webfont.svg#texgyreadventor-regular-webfont') format('svg');
+    src: url('/common/vendor/fonts/texgyreadventor-regular-webfont.eot');
+    src: url('/common/vendor/fonts/texgyreadventor-regular-webfont.eot?#iefix') format('embedded-opentype'),
+         url('/common/vendor/fonts/texgyreadventor-regular-webfont.woff') format('woff'),
+         url('/common/vendor/fonts/texgyreadventor-regular-webfont.ttf') format('truetype'),
+         url('/common/vendor/fonts/texgyreadventor-regular-webfont.svg#texgyreadventor-regular-webfont') format('svg');
     font-weight: normal;
     font-style: normal;
 
@@ -64,11 +64,11 @@
 
 @font-face {
     font-family: 'sinkin_sans600_semibold';
-    src: url('../fonts/texgyreadventor-bold-webfont.eot');
-    src: url('../fonts/texgyreadventor-bold-webfont.eot?#iefix') format('embedded-opentype'),
-         url('../fonts/texgyreadventor-bold-webfont.woff') format('woff'),
-         url('../fonts/texgyreadventor-bold-webfont.ttf') format('truetype'),
-         url('../fonts/texgyreadventor-bold-webfont.svg#texgyreadventor-bold-webfont') format('svg');
+    src: url('/common/vendor/fonts/texgyreadventor-bold-webfont.eot');
+    src: url('/common/vendor/fonts/texgyreadventor-bold-webfont.eot?#iefix') format('embedded-opentype'),
+         url('/common/vendor/fonts/texgyreadventor-bold-webfont.woff') format('woff'),
+         url('/common/vendor/fonts/texgyreadventor-bold-webfont.ttf') format('truetype'),
+         url('/common/vendor/fonts/texgyreadventor-bold-webfont.svg#texgyreadventor-bold-webfont') format('svg');
     font-weight: normal;
     font-style: normal;
 
@@ -76,11 +76,11 @@
 
 @font-face {
     font-family: 'sinkin_sans700_bold';
-    src: url('../fonts/texgyreadventor-bold-webfont.eot');
-    src: url('../fonts/texgyreadventor-bold-webfont.eot?#iefix') format('embedded-opentype'),
-         url('../fonts/texgyreadventor-bold-webfont.woff') format('woff'),
-         url('../fonts/texgyreadventor-bold-webfont.ttf') format('truetype'),
-         url('../fonts/texgyreadventor-bold-webfont.svg#sinkin_sans700_bold') format('svg');
+    src: url('/common/vendor/fonts/texgyreadventor-bold-webfont.eot');
+    src: url('/common/vendor/fonts/texgyreadventor-bold-webfont.eot?#iefix') format('embedded-opentype'),
+         url('/common/vendor/fonts/texgyreadventor-bold-webfont.woff') format('woff'),
+         url('/common/vendor/fonts/texgyreadventor-bold-webfont.ttf') format('truetype'),
+         url('/common/vendor/fonts/texgyreadventor-bold-webfont.svg#sinkin_sans700_bold') format('svg');
     font-weight: normal;
     font-style: normal;
 
@@ -245,21 +245,21 @@ h4 {
 /* OVERVIEW */
 
 
-#overview h2 {
+#concept h2 {
 	margin:10px 0;
 }
 
 
-#overview h3 span {
+#concept h3 span {
 	font-size:30px;
 	vertical-align:middle;
 }
 
-#overview h4 {
+#concept h4 {
 	margin-bottom:20px;
 }
 
-#overview .lead {
+#concept .lead {
 	letter-spacing:0px;
 }
 
@@ -302,7 +302,7 @@ h4 {
 /* SPEAKER */
 
 /*
-.speaker {
+.organizer {
 	margin-bottom:30px;
 	min-height: 280px; 
     text-align: center; 
@@ -310,12 +310,12 @@ h4 {
 
 */
 
-.speaker img {
+.organizer img {
 	width:100%;
 	display: block;
 }
 
-.speaker figure {
+.organizer figure {
 	overflow: hidden;
 	position: relative;
 	display:table;
@@ -323,7 +323,7 @@ h4 {
 	transition: width 0.3s ease;
 }
 
-.speaker figcaption {
+.organizer figcaption {
 	display: table-cell;
 	width:100%;
 	height:100%;
@@ -341,41 +341,41 @@ h4 {
 	        transition-delay: 100ms;
 }
  
-.speaker figcaption p {
+.organizer figcaption p {
 	font-size: 0.8em;
 }
 
-.speaker:hover figcaption {
+.organizer:hover figcaption {
 	opacity: 1;
 }
 
-.speaker:hover, .speaker:active {
+.organizer:hover, .organizer:active {
 -webkit-tap-highlight-color: rgba(0,0,0,0);
 -webkit-user-select: none;
 -webkit-touch-callout: none
 }
 
-.speaker .social {
+.organizer .social {
 	position:absolute;
 	bottom:0px;
 	right:10px;
 }
 
-.speaker a,
-.speaker .social a {
+.organizer a,
+.organizer .social a {
 	text-decoration:none;
 	margin:0;
 	padding:0;
 }
-.speaker a:hover,
-.speaker .social a:hover{
+.organizer a:hover,
+.organizer .social a:hover{
 	text-decoration:none;
 	-webkit-transition: all 0.3s;
 	-moz-transition: all 0.3s;
 	transition: all 0.3s;
 }
 
-.speaker .title {
+.organizer .title {
 	font-family:'sinkin_sans200_x_light';
 	font-size:12px;
 }
@@ -418,7 +418,7 @@ h4 {
        This clears the float every 4th item to prevent layout breakage. */
 /*
 @media (min-width: 1200px) {
-    .row.col-lg-offset-2 .speaker:nth-child(4n+1) {
+    .row.col-lg-offset-2 .organizer:nth-child(4n+1) {
     clear: left;
     }
 }
@@ -427,7 +427,7 @@ h4 {
 
 /* Create a flexbox container for the logos to align them vertically */
 /*
-.speaker .logo-container {
+.organizer .logo-container {
     display: flex !important;
     align-items: center;     
     justify-content: center; 
@@ -439,7 +439,7 @@ h4 {
 
 /* Ensure images don't overflow the fixed height container */
 /*
-.speaker .logo-container img {
+.organizer .logo-container img {
     max-height: 140px;       
     width: auto;             
     max-width: 100%;
@@ -502,20 +502,20 @@ h4 {
 
 /* Schedule Pagination */
 
-#days .item {
+#program-days .item {
 	margin:10px;
 	padding:10px;
 }
 
-#days .item:hover,
-#days .item:active {
+#program-days .item:hover,
+#program-days .item:active {
 	-webkit-transition: all 0.3s;
 	-moz-transition: all 0.3s;
 	transition: all 0.3s;
 }
 
-#days .item h4,
-#days .item h5 {
+#program-days .item h4,
+#program-days .item h5 {
 	font-family:'sinkin_sans600_semibold';
 	margin-bottom:10px;
 	text-align:center;
@@ -525,7 +525,7 @@ h4 {
 
 /* VENUE */
 
-#venue {
+#contacts {
 	padding:0 0 80px 0;
 }
 
@@ -538,7 +538,7 @@ h4 {
 	position:relative;
 }
 
-.venue-address {
+.contacts-address {
 	padding:15px;
 	margin:0 15px;
 	min-height:250px;
@@ -547,16 +547,16 @@ h4 {
 	text-shadow: 2px 2px #8e44ad;
 }
 
-#venue h3 {
+#contacts h3 {
 	margin:30px 0;
 	text-shadow: 2px 2px #8e44ad;
 }
 
-#venue .venue-address h2 {
+#contacts .contacts-address h2 {
 	margin:0 0 15px 0;
 }
 
-#venue h4 {
+#contacts h4 {
 	font-family:'sinkin_sans600_semibold';
 	margin-bottom:15px;
 }
@@ -566,13 +566,13 @@ h4 {
 	margin-top:25px;
 }
 
-#venue i {
+#contacts i {
 	margin:0 10px 0 0;
  	float:left;
 	vertical-align:middle;
 }
 
-#venue .social {
+#contacts .social {
 	position:absolute;
 	bottom:5px;
 }
@@ -584,7 +584,7 @@ h4 {
 
 /* TESTIMONIAL */
 
-#testimonial {
+#committee {
 	background:url(../img/register-bg.png) bottom center no-repeat fixed;
 	width:100%;
 	height:auto;
@@ -596,34 +596,34 @@ h4 {
 	-moz-background-size:cover;
 }
 
-#testimonial .item {
+#committee .item {
 	margin:0 15px;
 }
 
-#testimonial img {
+#committee img {
 	margin-bottom:20px;
 	vertical-align:middle;
 }
 
 
-#testimonial .item div {
+#committee .item div {
 	display:table-cell;
 	vertical-align:middle;
 }
 
-#testimonial p {
+#committee p {
 	font-size:17px;
 	text-shadow: 1px 1px #8e44ad;
 }
 
-#testimonial h4 {
+#committee h4 {
 	font-family:'sinkin_sans700_bold';
 	letter-spacing:1px;
 	margin:0;
 	text-shadow: 2px 2px #8e44ad;
 }
 
-#quote {
+#committee-carousel {
 	padding-top:30px;
 }
 
@@ -664,28 +664,28 @@ h4 {
 
 /* FAQ - GALLERY */
 
-#faq-gallery {
+#topics-gallery {
 	padding:70px 0;
 }
 
-#faq-gallery p {
+#topics-gallery p {
 	margin-bottom:20px;
 }
 
-#faq-gallery a:hover {
+#topics-gallery a:hover {
 	text-decoration:none;
 }
 
-#faq i {
+#topics i {
 	margin-right:10px;
 	vertical-align:middle;
 }
 
-#gallery img {
+#photo-gallery img {
 	margin-bottom:30px;
 }
 
-#gallery img:hover {
+#photo-gallery img:hover {
 	opacity:0.5;
 	filter:Alpha(opacity=50); /* IE8 and earlier */
 	-webkit-transition: all 0.3s;
@@ -766,13 +766,13 @@ h4 {
 
 /* CONTACT */
 
-#contact {
+#accommodation {
 	font-size:13px;
 	padding:0;
 	position:relative;
 }
 
-.contact {
+.accommodation-info {
 	padding:15px;
 	margin:0 15px 0 10px;
 	height:576px;
@@ -780,32 +780,32 @@ h4 {
 	bottom:0;
 }
 
-.contact h2 {
+.accommodation-info h2 {
 	margin-bottom:10px;
 }
 
-#contact p {
+#accommodation p {
 	float:left;
 	text-shadow: 2px 2px #8e44ad;
 }
 
-#contact .address {
+#accommodation .address {
 	font-size:21px;
 	margin:20px 0;
 }
 
-#contact .social {
+#accommodation .social {
 	position:absolute;
 	bottom:5px;
 }
 
-#gmap_canvas {
+#accommodation-map {
 	position:relative;
 	height:576px;
 	width:100%;
 }
 
-#gmap_canvas img{
+#accommodation-map img{
 	max-width:none!important;
 	background:none!important
 }

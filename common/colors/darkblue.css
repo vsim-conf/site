@@ -73,62 +73,60 @@ body {
 
 /* OVERVIEW */
 
-#overview h3 {
+#overview h3, #concept h3 {
 	color:#999999;
 }
 
-#overview h3 span {
+#overview h3 span, #concept h3 span {
 	color:#2e2e2e;
 
 }
 
-#overview h4 {
+#overview h4, #concept h4 {
 	margin-bottom:20px;
 }
 
-#overview i {
+#overview i, #concept i {
 	color:#34495e;
 }
 
-#overview .lead {
+#overview .lead, #concept .lead {
 	color:#999999;
 }
 
-#overview .fa-circle {
+#overview .fa-circle, #concept .fa-circle {
 	color:#34495e;
 }
 
 
 /* SPEAKER */
 
-#speakers {
+#speakers, #organizers {
 	background:#efefef;
 }
 
-.speaker figcaption {
+.speaker figcaption, .organizer figcaption {
 	background: rgba(52, 73, 94, 0.85);
 	color: #ffffff;
 }
  
-.speaker figcaption h4 {
+.speaker figcaption h4, .organizer figcaption h4 {
 	color:#ffffff;
 }
 
-.speaker figcaption p {
+.speaker figcaption p, .organizer figcaption p {
 	color:#ffffff;
 }
 
-.speaker a,
-.speaker .social a {
+.speaker a, .speaker .social a, .organizer a, .organizer .social a {
 	color:rgba(255, 255, 255, .75);
 }
 
-.speaker a:hover,
-.speaker .social a:hover{
+.speaker a:hover, .speaker .social a:hover, .organizer a:hover, .organizer .social a:hover {
 	color:rgba(255, 255, 255, 1);
 }
 
-.speaker .title {
+.speaker .title, .organizer .title {
 	color:#888888;
 }
 
@@ -172,43 +170,42 @@ body {
 
 /* Schedule Pagination */
 
-#days .item {
+#days .item, #program-days .item {
 	background:#efefef;
 }
 
-#days .item:hover,
-#days .item:active {
+#days .item:hover, #days .item:active, #program-days .item:hover, #program-days .item:active {
 	color:#ffffff;
 	background:#34495e;
 }
 
 /* VENUE */
 
-.venue-address {
+.venue-address, .contacts-address {
 	color:#ffffff;
 	background:rgba(52, 73, 94, 0.85);
 }
 
-#venue h3 {
+#venue h3, #contacts h3 {
 	color:#34495e;
 }
 
-#venue .venue-address h2 {
+#venue .venue-address h2, #contacts .contacts-address h2 {
 	color:#ffffff;
 }
 
-#venue i {
+#venue i, #contacts i {
 	color:#34495e;
 }
 
-#venue .fa-inverse {
+#venue .fa-inverse, #contacts .fa-inverse {
 	color:#ffffff;
 }
 
 
 /* TESTIMONIAL */
 
-#testimonial {
+#testimonial, #committee {
 	color:#ffffff;
 }
 
@@ -234,11 +231,11 @@ body {
 
 /* FAQ - GALLERY */
 
-#faq-gallery {
+#faq-gallery, #topics-gallery {
 	background:#ececec;
 }
 
-#faq i {
+#faq i, #topics i {
 	color:#34495e;
 }
 
@@ -277,7 +274,7 @@ body {
 
 /* CONTACT */
 
-.contact {
+.contact, .accommodation-info {
 	color:#ffffff;
 	background:rgba(52, 73, 94, 0.85);
 }
