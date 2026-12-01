@@ -23,3 +23,7 @@
 
 /* program download buttons (template) */
 .program-downloads a { display: inline-block; margin: 4px; padding: 6px 14px; text-decoration: none; }
+
+/* credit line for the header image (template) */
+.header-credit { margin: 6px 0 0; font-size: 11px; opacity: .75; color: #fff; }
+.header-credit:empty { display: none; }

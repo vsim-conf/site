@@ -1,0 +1,24 @@
+# Options for the "Publish program" action (program rows are in config/program.csv).
+#
+# program.csv columns (keep the header line):
+#   Date        YYYY-MM-DD (or DD.MM.YYYY)
+#   Time        the same for all rows of a session, e.g. "09.00 - 13.30"
+#   Session     session title; consecutive rows with the same Date+Time+Session form one session
+#   Topic       optional discussion topic, shown underlined above the papers
+#   Room        e.g. "The conference hall"
+#   Paper title / Authors   one row per paper, in the order they should appear (leave empty for breaks etc.)
+#   Poster      empty, "poster" or "video poster" -> adds "(poster)" / "(video poster)" after the authors
+
+# icon (Font Awesome 4 name) chosen by a word in the session title; first match wins
+icons:
+  lunch: fa-cutlery
+  dinner: fa-cutlery
+  coffee: fa-coffee
+  break: fa-coffee
+  travel: fa-plane
+  excursion: fa-map-marker
+  seminar: fa-graduation-cap
+  cocktail: fa-glass
+session_icon: fa-plus-circle    # sessions with papers
+default_icon: fa-clock-o        # everything else
+default_room: ""

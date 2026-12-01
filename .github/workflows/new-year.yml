@@ -1,0 +1,37 @@
+name: Start new conference year
+
+# Archives the current conference into its <year>/ folder and starts the next one
+# from config/new-year.yml (plus the images uploaded to config/new-year/).
+# The result is a pull request - review it, then merge to publish.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  new-year:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pyyaml pillow
+      - name: Archive current year and start the new one
+        run: python3 tools/vsim.py new-year
+      - name: Open pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          YEAR=$(grep -oP '^year:\s*\K\d{4}' config/new-year.yml)
+          BRANCH="new-year-$YEAR-$(date +%Y%m%d%H%M%S)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add -A
+          git commit -m "Start VSIM $YEAR: archive previous year, new site from config/new-year.yml"
+          git push origin "$BRANCH"
+          gh pr create --title "Start VSIM $YEAR" --body "Created by the *Start new conference year* action from \`config/new-year.yml\`. Check the preview of the files, then merge to publish." --base "${{ github.ref_name }}" --head "$BRANCH"
