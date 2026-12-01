@@ -172,7 +172,7 @@ def logo(yy, color, out):
     x = (W * S - (box[2] - box[0])) // 2 - box[0]
     y = (H * S - (box[3] - box[1])) // 2 - box[1]
     d.text((x, y), text, font=font, fill=(255, 255, 255, 255), stroke_width=3 * S, stroke_fill=color)
-    img.resize((W, H), Image.LANCZOS).save(out)
+    img.resize((W, H), Image.Resampling.LANCZOS).save(out)
 
 
 def save_jpg(src, dst, max_w, max_h, crop=None, quality=82):
@@ -186,7 +186,7 @@ def save_jpg(src, dst, max_w, max_h, crop=None, quality=82):
             nw = int(h * r); im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
         else:
             nh = int(w / r); im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
-    im.thumbnail((max_w, max_h), Image.LANCZOS)
+    im.thumbnail((max_w, max_h), Image.Resampling.LANCZOS)
     im.save(dst, 'JPEG', quality=quality, optimize=True, progressive=True)
 
 
@@ -310,7 +310,8 @@ def cmd_new_year(a):
     # 2. year list
     yp = ROOT / 'common' / 'vsim-years.js'
     ys = read(yp)
-    ys, n = re.subn(r'(\{\s*year:\s*%d\b[^}]*url:\s*")/(")' % old, r'\1/%d/\2' % old, ys)
+    ys, n = re.subn(r'(\{\s*year:\s*%d\b[^}]*url:\s*)"/",\s*' % old,
+                    lambda m: m.group(1) + '%-11s' % ('"/%d/",' % old), ys)
     if not n:
         fail('current year %d with url "/" not found in common/vsim-years.js' % old)
     line = '  { year: %d, edition: %-8s url: "/",         playlist: null },\n' % (new, '"%s",' % edition_of(new))
