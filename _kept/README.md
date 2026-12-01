@@ -32,3 +32,5 @@ This folder starts with `_`, so GitHub Pages does not publish it.
 | `2025-top-bg.png` | `2025/img/top-bg.png` | 858 KB |  |
 | `speaker10.png` | `2026/img/speaker10.png` | 257 KB | `img/speaker10.png` |
 | `2026-speaker3.png` | `2026/img/speaker3.png` | 119 KB | `img/speaker3.png` |
+
+`google-form-header-vsim-2027.png` – 1600×400 header for the 2027 Google Form (washed 2027 background with the conference title), made in December 2026.
