@@ -302,7 +302,7 @@ def cmd_new_year(a):
     for item in ARCHIVE_ITEMS:
         src = ROOT / item
         if src.is_dir():
-            shutil.copytree(src, archive / item)
+            shutil.copytree(src, archive / item, ignore=shutil.ignore_patterns('candidates-*', 'gallery-20*', 'Thumbs.db', '*.psd'))
         elif src.is_file():
             shutil.copy2(src, archive / item)
     print('archived %d into %s/' % (old, archive.name))

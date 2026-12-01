@@ -6,7 +6,8 @@
  * playlist: full YouTube playlist URL, or null if there is none (then no button is shown).
  */
 window.VSIM_YEARS = [
-  { year: 2026, edition: "XIX",   url: "/",         playlist: "https://www.youtube.com/playlist?list=PLO1QUAqCkJ7U" },
+  { year: 2027, edition: "XX",    url: "/",         playlist: null },
+  { year: 2026, edition: "XIX",   url: "/2026/",  playlist: "https://www.youtube.com/playlist?list=PLO1QUAqCkJ7U" },
   { year: 2025, edition: "XVIII", url: "/2025/",    playlist: "https://www.youtube.com/playlist?list=PLX9ryRl9v7BDIGfwRU57xHcAu0KdDu1Oi" },
   { year: 2024, edition: "XVII",  url: "/2024/",    playlist: "https://www.youtube.com/playlist?list=PLX9ryRl9v7BCWYTBnxet7VWx3P-TrNnfj" },
   { year: 2023, edition: "XVI",   url: "/2023/",    playlist: "https://www.youtube.com/playlist?list=PLX9ryRl9v7BAkwDyAZIWL2uvzkdF48SfH" },

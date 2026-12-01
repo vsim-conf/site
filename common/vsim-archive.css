@@ -25,5 +25,5 @@
 .program-downloads a { display: inline-block; margin: 4px; padding: 6px 14px; text-decoration: none; }
 
 /* credit line for the header image (template) */
-.header-credit { margin: 6px 0 0; font-size: 11px; opacity: .75; color: #fff; }
+.header-credit { position: absolute; left: 0; right: 0; bottom: -22px; margin: 0; padding: 0 12px; font-size: 11px; line-height: 20px; text-align: right; color: #888; }
 .header-credit:empty { display: none; }
