@@ -12,7 +12,6 @@ Vanguard Scientific Instruments in Management – https://vsim-conf.info (GitHub
 | `common/` | shared files used by all years: libraries and fonts (`vendor/`), color themes (`colors/`), shared gallery images, archive strip / map / program-download scripts |
 | `config/` | settings for the two yearly GitHub Actions |
 | `tools/vsim.py` | the script the Actions run (also runnable locally) |
-| `_kept/` | files kept from the 2026 cleanup, to be moved where needed (not published) |
 
 ## Every year
 
