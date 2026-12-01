@@ -17,15 +17,15 @@
         
 
         <!-- CSS -->
-        <link rel="stylesheet" href="css/bootstrap.css">
-        <link rel="stylesheet" href="css/font-awesome.min.css">
-        <link rel="stylesheet" href="css/jquery.countdown.css">
-        <link rel="stylesheet" href="css/magnific-popup.css">
-        <link rel="stylesheet" href="css/flipCard.css">
-        <link rel="stylesheet" href="css/owl.carousel.css">
-        <link rel="stylesheet" href="css/owl.theme.css">
+        <link rel="stylesheet" href="/common/vendor/css/bootstrap.09e4ac55.css">
+        <link rel="stylesheet" href="/common/vendor/css/font-awesome.min.css">
+        <link rel="stylesheet" href="/common/vendor/css/jquery.countdown.css">
+        <link rel="stylesheet" href="/common/vendor/css/magnific-popup.css">
+        <link rel="stylesheet" href="/common/vendor/css/flipCard.css">
+        <link rel="stylesheet" href="/common/vendor/css/owl.carousel.css">
+        <link rel="stylesheet" href="/common/vendor/css/owl.theme.css">
         <link rel="stylesheet" href="css/main.css">
-        <link rel="stylesheet" href="css/color/blue.css"><!-- Choose your color, green, blue, yellow, red, darkblue, purple -->
+        <link rel="stylesheet" href="/common/colors/blue.css"><!-- Choose your color, green, blue, yellow, red, darkblue, purple -->
 
 
         <!-- Font -->
@@ -35,6 +35,7 @@
         <link rel="shortcut icon" href="img/favicon.ico">
 
 
+		<link rel="stylesheet" href="/common/vsim-archive.css">
 	</head>
 
 	<body>
@@ -73,7 +74,7 @@
                 <li><a data-scroll href="#venue">Контакти</a></li>
 				<li><a data-scroll href="#archive">Архив</a></li>
                 <li><a data-scroll href="http://bit.ly/vsim-conf">Заявка</a></li>
-                <li><a data-scroll href="http://vsim-conf.info/en/">English</a></li>				
+                <li><a data-scroll href="en/index.html">English</a></li>				
               </ul>
             </div><!-- /.navbar-collapse -->
           </div>
@@ -93,6 +94,7 @@
                         </div>
                         
                         <div class="col-md-4 col-lg-4 col-md-offset-4 text-center">
+                            <div data-vsim="playlist" data-label="&#9654; Видеозаписи в YouTube"></div>
                             <div id="countdown"></div>
                         </div>
                     
@@ -150,7 +152,7 @@
                                         <a href="http://basaga.org"><i class="fa fa-2x fa-external-link"></i></a>
                                         <div class="social">
                                         	<a href="https://www.facebook.com/groups/176205079074342/"><i class="fa fa-2x fa-facebook-square"></i></a>
-                                            <a href="@MarchevGames"><i class="fa fa-2x fa-twitter-square"></i></a>
+                                            <a href="https://twitter.com/MarchevGames"><i class="fa fa-2x fa-twitter-square"></i></a>
                                         </div>
                                     </figcaption>
                                 </figure>
@@ -403,6 +405,7 @@
             	<div class="row">
                 	<div class="col-lg-10 col-lg-offset-1">
                     	<h2 class="uppercase text-center">Програма</h2>
+						<div data-vsim="playlist" data-label="&#9654; Видеозаписи в YouTube"></div>
                         
                         <div id="days" class="owl-carousel">
                         	<div class="item uppercase">
@@ -484,8 +487,7 @@
 											Gretl: Gnu Regression, Econometrics and Time-series Library (<a href="http://gretl.sourceforge.net/win32/">http://gretl.sourceforge.net/win32/</a>)<br>
 											<br>
 											Молим всички участници да попълнат кратка анкета за уъркшопа на следния адрес: <a href="https://goo.gl/forms/tcMeSbaUFvOf7YLs1">https://goo.gl/forms/tcMeSbaUFvOf7YLs1</a><br>
-											<br>
-											Материалите от уъркшопа може <a href="http://vsim-conf.info/doctoral_workshop.rar">да свалите от тук...</a></p>
+											<br></p>
                                             <span class="name">Конферентна зала</span>
                                         </div>
                                     </div>
@@ -918,7 +920,7 @@
         <section id="contact">
         	
              <!-- map -->
-            <div id="gmap_canvas"></div>
+            <div id="gmap_canvas" data-vsim="map"></div>
             
             <div class="container">
             	<div class="row">
@@ -926,7 +928,7 @@
                     	<div class="contact">
                         		<h2 class="uppercase">Настаняване</h2>
 								<p>Заседанията на конференцията и социалната програма <br>
-								се провеждат в<a href="http://maps.google.com/mapsq=42.643418,27.679839&t=h&sll=42.643421,27.67982&sspn=0,0&hl=bg&ie=UTF8&ll=42.643398,27.679828&spn=0.00178,0.003428&z=18&iwloc=A"> Учебно – оздравителна база на УНСС</a> в Равда.<br>
+								се провеждат в<a href="https://maps.google.com/?q=42.643418,27.679839"> Учебно – оздравителна база на УНСС</a> в Равда.<br>
 								За улеснение на участниците, предоставяме контакти на <br>
 								няколко хотела, намиращи се в близост, като разбира се <br>
 								всеки свободно организира своето настаняване.<br>
@@ -1073,15 +1075,15 @@
                         	<h3>Галерия</h3>
                             <p>Фотографии от конференцията VSIM:15</p>
                         	<div class="row">
-                            	<a class="image-link col-md-4 col-lg-4" href="img/gallery-img1.png"><img class="img-responsive" src="img/thumb1.png" alt=""></a>
-                                <a class="image-link col-md-4 col-lg-4" href="img/gallery-img2.png"><img class="img-responsive" src="img/thumb2.png" alt=""></a>
-                                <a class="image-link col-md-4 col-lg-4" href="img/gallery-img3.png"><img class="img-responsive" src="img/thumb3.png" alt=""></a>
-                                <a class="image-link col-md-4 col-lg-4" href="img/gallery-img4.png"><img class="img-responsive" src="img/thumb4.png" alt=""></a>
-                                <a class="image-link col-md-4 col-lg-4" href="img/gallery-img5.png"><img class="img-responsive" src="img/thumb5.png" alt=""></a>
-                                <a class="image-link col-md-4 col-lg-4" href="img/gallery-img6.png"><img class="img-responsive" src="img/thumb6.png" alt=""></a>
-								<a class="image-link col-md-4 col-lg-4" href="img/gallery-img7.png"><img class="img-responsive" src="img/thumb7.png" alt=""></a>
-								<a class="image-link col-md-4 col-lg-4" href="img/gallery-img8.png"><img class="img-responsive" src="img/thumb8.png" alt=""></a>
-								<a class="image-link col-md-4 col-lg-4" href="img/gallery-img9.png"><img class="img-responsive" src="img/thumb9.png" alt=""></a>
+                            	<a class="image-link col-md-4 col-lg-4" href="/common/gallery/gallery-img1-38ec7004.jpg"><img class="img-responsive" src="/common/gallery/thumb1-68f1ace4.jpg" alt=""></a>
+                                <a class="image-link col-md-4 col-lg-4" href="/common/gallery/gallery-img2-61880d0d.jpg"><img class="img-responsive" src="/common/gallery/thumb2-d9995924.jpg" alt=""></a>
+                                <a class="image-link col-md-4 col-lg-4" href="/common/gallery/gallery-img3-a6b12407.jpg"><img class="img-responsive" src="/common/gallery/thumb3-e7cb6a65.jpg" alt=""></a>
+                                <a class="image-link col-md-4 col-lg-4" href="/common/gallery/gallery-img4-1b4a61c1.jpg"><img class="img-responsive" src="/common/gallery/thumb4-9a5ef4f7.jpg" alt=""></a>
+                                <a class="image-link col-md-4 col-lg-4" href="/common/gallery/gallery-img5-4632a46a.jpg"><img class="img-responsive" src="/common/gallery/thumb5-41829261.jpg" alt=""></a>
+                                <a class="image-link col-md-4 col-lg-4" href="/common/gallery/gallery-img6-4ea31fd4.jpg"><img class="img-responsive" src="/common/gallery/thumb6-50c33381.jpg" alt=""></a>
+								<a class="image-link col-md-4 col-lg-4" href="/common/gallery/gallery-img7-e1318e97.jpg"><img class="img-responsive" src="/common/gallery/thumb7-bb9d2dea.jpg" alt=""></a>
+								<a class="image-link col-md-4 col-lg-4" href="/common/gallery/gallery-img8-f350941b.jpg"><img class="img-responsive" src="/common/gallery/thumb8-18e336ea.jpg" alt=""></a>
+								<a class="image-link col-md-4 col-lg-4" href="/common/gallery/gallery-img9-a382c00e.jpg"><img class="img-responsive" src="/common/gallery/thumb9-1bce644b.jpg" alt=""></a>
                             </div>
                         </div>
                     </div>
@@ -1146,7 +1148,7 @@
 				<div class="container">
 					<div class="col-lg-10 col-lg-offset-1">
 						<div class="item text-left">
-									<h4 class="uppercase">Архив:<a href="http://vsim-conf.info/2015/"> 2015</a><a href="http://vsim-conf.info/2014/"> 2014</a><a href="http://vsim-conf.info/2013/"> 2013</a><a href="http://vsim-conf.info/2012/"> 2012</a><a href="http://vsim-conf.info/2011/"> 2011</a><a href="http://vsim-conf.info/2010/"> 2010</a><a href="http://vsim-conf.info/2009/"> 2009</a><a href="http://vsim-conf.info/2008/"> 2008</a></h4>
+									<div data-vsim="archive" data-label="Архив:"></div>
 						</div>
 					</div>
 				</div>
@@ -1154,18 +1156,17 @@
         </section>
 		
 		<!-- modernizr -->
-        <script src="js/modernizr.custom.00695.js"></script>
-    	<script src="js/jquery-1.11.0.min.js"></script>
-        <script type="text/javascript" src="http://maps.google.com/maps/api/js?sensor=false"></script>
-        <script src="js/bootstrap.min.js"></script>
-        <script src="js/jquery.countdown.js"></script>
-        <script src="js/owl.carousel.min.js"></script>
-        <script src="js/jquery.magnific-popup.min.js"></script>
-        <script src="js/jquery.countTo.js"></script>
-        <script src="js/flipCard.js"></script>
-        <script src="js/jquery.stellar.min.js"></script>
-        <script src="js/smooth-scroll.js"></script>
-        <script src="js/retina-1.1.0.min.js"></script>
+        <script src="/common/vendor/js/modernizr.custom.00695.js"></script>
+    	<script src="/common/vendor/js/jquery-1.11.0.min.js"></script>
+        <script src="/common/vendor/js/bootstrap.min.js"></script>
+        <script src="/common/vendor/js/jquery.countdown.bg.js"></script>
+        <script src="/common/vendor/js/owl.carousel.min.2fec2de7.js"></script>
+        <script src="/common/vendor/js/jquery.magnific-popup.min.js"></script>
+        <script src="/common/vendor/js/jquery.countTo.js"></script>
+        <script src="/common/vendor/js/flipCard.js"></script>
+        <script src="/common/vendor/js/jquery.stellar.min.js"></script>
+        <script src="/common/vendor/js/smooth-scroll.js"></script>
+        <script src="/common/vendor/js/retina-1.1.0.min.js"></script>
         <script src="js/main.js"></script>
       	
         <!-- GOOGLE ANALYTICS -->
@@ -1180,5 +1181,7 @@
 
 		</script>
 
-		</body>
+			<script src="/common/vsim-years.js"></script>
+		<script src="/common/vsim-archive.js"></script>
+	</body>
 </html>

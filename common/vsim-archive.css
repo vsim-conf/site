@@ -1,0 +1,33 @@
+/* VSIM shared components (archive strip, playlist button, map) */
+.vsim-archive a, .vsim-archive .vsim-archive-current { display: inline-block; margin: 0 0.25em; }
+.vsim-archive .vsim-archive-current { font-weight: bold; text-decoration: underline; }
+
+[data-vsim="playlist"] { margin: 12px 0; text-align: center; }
+.vsim-playlist-btn {
+  display: inline-block;
+  padding: 8px 18px;
+  border: 2px solid currentColor;
+  border-radius: 4px;
+  color: inherit;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.vsim-playlist-btn:hover, .vsim-playlist-btn:focus { opacity: 0.8; text-decoration: none; color: inherit; }
+#top .vsim-playlist-btn { color: #fff; }
+
+[data-vsim="map"] { position: relative; }
+.vsim-map { display: block; width: 100%; height: 100%; min-height: 300px; border: 0; }
+
+/* program download buttons (template) */
+.program-downloads a { display: inline-block; margin: 4px; padding: 6px 14px; text-decoration: none; }
+
+/* credit line for the header image (template) */
+.header-credit { position: absolute; left: 0; right: 0; bottom: -22px; margin: 0; padding: 0 12px; font-size: 11px; line-height: 20px; text-align: right; color: #888; }
+.header-credit:empty { display: none; }
+
+/* organizer / co-sponsor logos: centred whatever their number (template) */
+.organizers-row { display: flex; flex-wrap: wrap; justify-content: center; margin-left: 0; margin-right: 0; }
+.organizers-row::before, .organizers-row::after { display: none; }

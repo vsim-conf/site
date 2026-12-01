@@ -1,0 +1,15 @@
+/* Poster pages (posters.html) - layout on top of the year's own theme CSS */
+.posters-page { padding-top: 0; }
+.posters-nav { position: static; margin: 0; }
+.posters-nav .container { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.posters-nav .container::before, .posters-nav .container::after { display: none; }
+.posters-nav .navbar-brand { height: auto; padding: 10px 0; }
+.posters-back { margin: 10px 0; }
+#posters { padding: 40px 0 60px; }
+#posters h2 { margin-bottom: 5px; }
+#posters h4 { margin-bottom: 30px; }
+#posters .poster { margin-bottom: 40px; }
+#posters .poster h3 { margin-bottom: 10px; }
+.poster-frame { display: block; width: 100%; height: 600px; border: 1px solid #ddd; margin-bottom: 10px; background: #fafafa; }
+.poster-link { padding: 40px 0; }
+#posters .button-dark, #posters .button-light, .posters-back { display: inline-block; padding: 8px 18px; text-decoration: none; }

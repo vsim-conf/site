@@ -1,0 +1,37 @@
+name: Publish program
+
+# Rebuilds the program (day tabs + sessions) in index.html from config/program.csv
+# and config/program.yml. After merging, small changes are made by hand in index.html.
+# Running it again replaces the whole program block with the CSV content.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  publish-program:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pyyaml
+      - name: Build program from CSV
+        run: python3 tools/vsim.py publish-program
+      - name: Open pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          BRANCH="program-$(date +%Y%m%d%H%M%S)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add -A
+          git commit -m "Publish program from config/program.csv"
+          git push origin "$BRANCH"
+          gh pr create --title "Publish program" --body "Created by the *Publish program* action from \`config/program.csv\`." --base "${{ github.ref_name }}" --head "$BRANCH" \
+            || echo "::notice title=Open the pull request yourself::Branch $BRANCH was pushed. Open https://github.com/${{ github.repository }}/compare/${{ github.ref_name }}...$BRANCH?expand=1 and click 'Create pull request'."

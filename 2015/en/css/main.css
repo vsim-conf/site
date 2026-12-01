@@ -27,11 +27,11 @@
 
 @font-face {
     font-family: 'sinkin_sans200_x_light';
-    src: url('../fonts/SinkinSans-200XLight-webfont.eot');
-    src: url('../fonts/SinkinSans-200XLight-webfont.eot?#iefix') format('embedded-opentype'),
-         url('../fonts/SinkinSans-200XLight-webfont.woff') format('woff'),
-         url('../fonts/SinkinSans-200XLight-webfont.ttf') format('truetype'),
-         url('../fonts/SinkinSans-200XLight-webfont.svg#sinkin_sans200_x_light') format('svg');
+    src: url('/common/vendor/fonts/SinkinSans-200XLight-webfont.eot');
+    src: url('/common/vendor/fonts/SinkinSans-200XLight-webfont.eot?#iefix') format('embedded-opentype'),
+         url('/common/vendor/fonts/SinkinSans-200XLight-webfont.woff') format('woff'),
+         url('/common/vendor/fonts/SinkinSans-200XLight-webfont.ttf') format('truetype'),
+         url('/common/vendor/fonts/SinkinSans-200XLight-webfont.svg#sinkin_sans200_x_light') format('svg');
     font-weight: normal;
     font-style: normal;
 
@@ -39,11 +39,11 @@
 
 @font-face {
     font-family: 'sinkin_sans300_light';
-    src: url('../fonts/SinkinSans-300Light-webfont.eot');
-    src: url('../fonts/SinkinSans-300Light-webfont.eot?#iefix') format('embedded-opentype'),
-         url('../fonts/SinkinSans-300Light-webfont.woff') format('woff'),
-         url('../fonts/SinkinSans-300Light-webfont.ttf') format('truetype'),
-         url('../fonts/SinkinSans-300Light-webfont.svg#sinkin_sans300_light') format('svg');
+    src: url('/common/vendor/fonts/SinkinSans-300Light-webfont.eot');
+    src: url('/common/vendor/fonts/SinkinSans-300Light-webfont.eot?#iefix') format('embedded-opentype'),
+         url('/common/vendor/fonts/SinkinSans-300Light-webfont.woff') format('woff'),
+         url('/common/vendor/fonts/SinkinSans-300Light-webfont.ttf') format('truetype'),
+         url('/common/vendor/fonts/SinkinSans-300Light-webfont.svg#sinkin_sans300_light') format('svg');
     font-weight: normal;
     font-style: normal;
 
@@ -51,11 +51,11 @@
 
 @font-face {
     font-family: 'sinkin_sans400_regular';
-    src: url('../fonts/SinkinSans-400Regular-webfont.eot');
-    src: url('../fonts/SinkinSans-400Regular-webfont.eot?#iefix') format('embedded-opentype'),
-         url('../fonts/SinkinSans-400Regular-webfont.woff') format('woff'),
-         url('../fonts/SinkinSans-400Regular-webfont.ttf') format('truetype'),
-         url('../fonts/SinkinSans-400Regular-webfont.svg#sinkin_sans400_regular') format('svg');
+    src: url('/common/vendor/fonts/SinkinSans-400Regular-webfont.eot');
+    src: url('/common/vendor/fonts/SinkinSans-400Regular-webfont.eot?#iefix') format('embedded-opentype'),
+         url('/common/vendor/fonts/SinkinSans-400Regular-webfont.woff') format('woff'),
+         url('/common/vendor/fonts/SinkinSans-400Regular-webfont.ttf') format('truetype'),
+         url('/common/vendor/fonts/SinkinSans-400Regular-webfont.svg#sinkin_sans400_regular') format('svg');
     font-weight: normal;
     font-style: normal;
 
@@ -63,11 +63,11 @@
 
 @font-face {
     font-family: 'sinkin_sans600_semibold';
-    src: url('../fonts/SinkinSans-600SemiBold-webfont.eot');
-    src: url('../fonts/SinkinSans-600SemiBold-webfont.eot?#iefix') format('embedded-opentype'),
-         url('../fonts/SinkinSans-600SemiBold-webfont.woff') format('woff'),
-         url('../fonts/SinkinSans-600SemiBold-webfont.ttf') format('truetype'),
-         url('../fonts/SinkinSans-600SemiBold-webfont.svg#sinkin_sans600_semibold') format('svg');
+    src: url('/common/vendor/fonts/SinkinSans-600SemiBold-webfont.eot');
+    src: url('/common/vendor/fonts/SinkinSans-600SemiBold-webfont.eot?#iefix') format('embedded-opentype'),
+         url('/common/vendor/fonts/SinkinSans-600SemiBold-webfont.woff') format('woff'),
+         url('/common/vendor/fonts/SinkinSans-600SemiBold-webfont.ttf') format('truetype'),
+         url('/common/vendor/fonts/SinkinSans-600SemiBold-webfont.svg#sinkin_sans600_semibold') format('svg');
     font-weight: normal;
     font-style: normal;
 
@@ -75,11 +75,11 @@
 
 @font-face {
     font-family: 'sinkin_sans700_bold';
-    src: url('../fonts/SinkinSans-700Bold-webfont.eot');
-    src: url('../fonts/SinkinSans-700Bold-webfont.eot?#iefix') format('embedded-opentype'),
-         url('../fonts/SinkinSans-700Bold-webfont.woff') format('woff'),
-         url('../fonts/SinkinSans-700Bold-webfont.ttf') format('truetype'),
-         url('../fonts/SinkinSans-700Bold-webfont.svg#sinkin_sans700_bold') format('svg');
+    src: url('/common/vendor/fonts/SinkinSans-700Bold-webfont.eot');
+    src: url('/common/vendor/fonts/SinkinSans-700Bold-webfont.eot?#iefix') format('embedded-opentype'),
+         url('/common/vendor/fonts/SinkinSans-700Bold-webfont.woff') format('woff'),
+         url('/common/vendor/fonts/SinkinSans-700Bold-webfont.ttf') format('truetype'),
+         url('/common/vendor/fonts/SinkinSans-700Bold-webfont.svg#sinkin_sans700_bold') format('svg');
     font-weight: normal;
     font-style: normal;
 
@@ -573,7 +573,7 @@ h4 {
 /* SUBSCRIBE */
 
 #subscribe {
-	background:url(../img/subscribe-bg.png) bottom center no-repeat fixed;
+	background:none; /* subscribe-bg.png never existed */
 	padding:50px 0;
 	background-size:cover;
 	-webkit-background-size:cover;

@@ -1,0 +1,38 @@
+# Settings for the "Start new conference year" action.
+# 1. Upload the header image and the 9 gallery photos to config/new-year/ (GitHub: Add file -> Upload files).
+#    Optional: upload your own logo.png there too - otherwise "VSIM:YY" is generated in the theme color.
+# 2. Fill in the values below and commit.
+# 3. GitHub -> Actions -> "Start new conference year" -> Run workflow. Review and merge the pull request it opens.
+# Everything not listed here (committee, organizers, topics, contacts, bank details, registration link...)
+# is carried over from the current page and edited by hand.
+
+year: 2027                     # the NEW conference year; the edition number (XX) is worked out from it
+start_date: 2027-09-02         # first day (arrival) - YYYY-MM-DD
+end_date: 2027-09-08           # last day (departure)
+countdown: "2027-09-03 09:00"  # when the countdown reaches zero (conference opening)
+timezone: "+03:00"             # time zone of the countdown time (Bulgaria in September: +03:00)
+
+theme_color: purple            # one of: green, blue, darkblue, purple, red, yellow (do not repeat last year's)
+
+header_image:
+  file: header.jpg             # file name uploaded to config/new-year/ (required)
+  credit: "zeros of the Riemann zeta function on the critical line Re(s) = 1/2"   # shown small under the countdown; "" for none
+
+gallery:                       # exactly 9 photo files uploaded to config/new-year/ (picked from the previous year)
+  - 20260914_125223.jpg
+  - 743e02d2-6f37-4b47-b1d7-56a8ef994362.jpg
+  - ddbded25-bded-4b15-8912-35706ef3bfea.jpg
+  - viber_image_2026-09-13_17-39-11-794.jpg
+  - viber_image_2026-09-23_01-31-12-319.jpg
+  - viber_image_2026-09-23_01-31-12-583.jpg
+  - viber_image_2026-09-23_01-31-34-513.jpg
+  - viber_image_2026-09-23_01-31-35-272.jpg
+  - viber_image_2026-09-23_01-31-35-388.jpg
+
+deadlines:                     # written into the page as text, exactly as given
+  application: "2 August"
+  visa: "1. June"
+  payment: "15 August"
+  fullpaper: "30 November"
+
+fee: "€100"                    # participation fee as shown on the page
