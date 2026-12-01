@@ -28,11 +28,11 @@
 
 @font-face {
     font-family: 'sinkin_sans200_x_light';
-    src: url('../fonts/texgyreadventor-regular-webfont.eot');
-    src: url('../fonts/texgyreadventor-regular-webfont.eot?#iefix') format('embedded-opentype'),
-         url('../fonts/texgyreadventor-regular-webfont.woff') format('woff'),
-         url('../fonts/texgyreadventor-regular-webfont.ttf') format('truetype'),
-         url('../fonts/texgyreadventor-regular-webfont.svg#texgyreadventor-regular-webfont') format('svg');
+    src: url('/common/vendor/fonts/texgyreadventor-regular-webfont.eot');
+    src: url('/common/vendor/fonts/texgyreadventor-regular-webfont.eot?#iefix') format('embedded-opentype'),
+         url('/common/vendor/fonts/texgyreadventor-regular-webfont.woff') format('woff'),
+         url('/common/vendor/fonts/texgyreadventor-regular-webfont.ttf') format('truetype'),
+         url('/common/vendor/fonts/texgyreadventor-regular-webfont.svg#texgyreadventor-regular-webfont') format('svg');
     font-weight: normal;
     font-style: normal;
 
@@ -40,11 +40,11 @@
 
 @font-face {
     font-family: 'sinkin_sans300_light';
-    src: url('../fonts/texgyreadventor-regular-webfont.eot');
-    src: url('../fonts/texgyreadventor-regular-webfont.eot?#iefix') format('embedded-opentype'),
-         url('../fonts/texgyreadventor-regular-webfont.woff') format('woff'),
-         url('../fonts/texgyreadventor-regular-webfont.ttf') format('truetype'),
-         url('../fonts/texgyreadventor-regular-webfont.svg#sinkin_sans300_light') format('svg');
+    src: url('/common/vendor/fonts/texgyreadventor-regular-webfont.eot');
+    src: url('/common/vendor/fonts/texgyreadventor-regular-webfont.eot?#iefix') format('embedded-opentype'),
+         url('/common/vendor/fonts/texgyreadventor-regular-webfont.woff') format('woff'),
+         url('/common/vendor/fonts/texgyreadventor-regular-webfont.ttf') format('truetype'),
+         url('/common/vendor/fonts/texgyreadventor-regular-webfont.svg#sinkin_sans300_light') format('svg');
     font-weight: normal;
     font-style: normal;
 
@@ -52,11 +52,11 @@
 
 @font-face {
     font-family: 'sinkin_sans400_regular';
-    src: url('../fonts/texgyreadventor-regular-webfont.eot');
-    src: url('../fonts/texgyreadventor-regular-webfont.eot?#iefix') format('embedded-opentype'),
-         url('../fonts/texgyreadventor-regular-webfont.woff') format('woff'),
-         url('../fonts/texgyreadventor-regular-webfont.ttf') format('truetype'),
-         url('../fonts/texgyreadventor-regular-webfont.svg#texgyreadventor-regular-webfont') format('svg');
+    src: url('/common/vendor/fonts/texgyreadventor-regular-webfont.eot');
+    src: url('/common/vendor/fonts/texgyreadventor-regular-webfont.eot?#iefix') format('embedded-opentype'),
+         url('/common/vendor/fonts/texgyreadventor-regular-webfont.woff') format('woff'),
+         url('/common/vendor/fonts/texgyreadventor-regular-webfont.ttf') format('truetype'),
+         url('/common/vendor/fonts/texgyreadventor-regular-webfont.svg#texgyreadventor-regular-webfont') format('svg');
     font-weight: normal;
     font-style: normal;
 
@@ -64,11 +64,11 @@
 
 @font-face {
     font-family: 'sinkin_sans600_semibold';
-    src: url('../fonts/texgyreadventor-bold-webfont.eot');
-    src: url('../fonts/texgyreadventor-bold-webfont.eot?#iefix') format('embedded-opentype'),
-         url('../fonts/texgyreadventor-bold-webfont.woff') format('woff'),
-         url('../fonts/texgyreadventor-bold-webfont.ttf') format('truetype'),
-         url('../fonts/texgyreadventor-bold-webfont.svg#texgyreadventor-bold-webfont') format('svg');
+    src: url('/common/vendor/fonts/texgyreadventor-bold-webfont.eot');
+    src: url('/common/vendor/fonts/texgyreadventor-bold-webfont.eot?#iefix') format('embedded-opentype'),
+         url('/common/vendor/fonts/texgyreadventor-bold-webfont.woff') format('woff'),
+         url('/common/vendor/fonts/texgyreadventor-bold-webfont.ttf') format('truetype'),
+         url('/common/vendor/fonts/texgyreadventor-bold-webfont.svg#texgyreadventor-bold-webfont') format('svg');
     font-weight: normal;
     font-style: normal;
 
@@ -76,11 +76,11 @@
 
 @font-face {
     font-family: 'sinkin_sans700_bold';
-    src: url('../fonts/texgyreadventor-bold-webfont.eot');
-    src: url('../fonts/texgyreadventor-bold-webfont.eot?#iefix') format('embedded-opentype'),
-         url('../fonts/texgyreadventor-bold-webfont.woff') format('woff'),
-         url('../fonts/texgyreadventor-bold-webfont.ttf') format('truetype'),
-         url('../fonts/texgyreadventor-bold-webfont.svg#sinkin_sans700_bold') format('svg');
+    src: url('/common/vendor/fonts/texgyreadventor-bold-webfont.eot');
+    src: url('/common/vendor/fonts/texgyreadventor-bold-webfont.eot?#iefix') format('embedded-opentype'),
+         url('/common/vendor/fonts/texgyreadventor-bold-webfont.woff') format('woff'),
+         url('/common/vendor/fonts/texgyreadventor-bold-webfont.ttf') format('truetype'),
+         url('/common/vendor/fonts/texgyreadventor-bold-webfont.svg#sinkin_sans700_bold') format('svg');
     font-weight: normal;
     font-style: normal;
 
