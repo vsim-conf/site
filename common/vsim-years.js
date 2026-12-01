@@ -6,13 +6,13 @@
  * playlist: full YouTube playlist URL, or null if there is none (then no button is shown).
  */
 window.VSIM_YEARS = [
-  { year: 2026, edition: "XIX",   url: "/",         playlist: null },
+  { year: 2026, edition: "XIX",   url: "/",         playlist: "https://www.youtube.com/playlist?list=PLO1QUAqCkJ7U" },
   { year: 2025, edition: "XVIII", url: "/2025/",    playlist: "https://www.youtube.com/playlist?list=PLX9ryRl9v7BDIGfwRU57xHcAu0KdDu1Oi" },
   { year: 2024, edition: "XVII",  url: "/2024/",    playlist: "https://www.youtube.com/playlist?list=PLX9ryRl9v7BCWYTBnxet7VWx3P-TrNnfj" },
   { year: 2023, edition: "XVI",   url: "/2023/",    playlist: "https://www.youtube.com/playlist?list=PLX9ryRl9v7BAkwDyAZIWL2uvzkdF48SfH" },
-  { year: 2022, edition: "XV",    url: "/2022/",    playlist: null },
+  { year: 2022, edition: "XV",    url: "/2022/",    playlist: "https://www.youtube.com/playlist?list=PLX9ryRl9v7BBPwqPR8HBSzwUNNgyoEzNB" },
   { year: 2021, edition: "XIV",   url: "/2021/",    playlist: "https://www.youtube.com/playlist?list=PLX9ryRl9v7BCBG6R6xVVrL1n0lfRl_iG8" },
-  { year: 2020, edition: "XIII",  url: "/2020/",    playlist: null },
+  { year: 2020, edition: "XIII",  url: "/2020/",    playlist: "https://www.youtube.com/playlist?list=PLX9ryRl9v7BALkKvdh0aNyP8SqS4F-zFK" },
   { year: 2019, edition: "XII",   url: "/2019/",    playlist: null },
   { year: 2018, edition: "XI",    url: "/2018/en/", playlist: null },
   { year: 2017, edition: "X",     url: "/2017/en/", playlist: null },
