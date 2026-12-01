@@ -11,8 +11,18 @@ jQuery(document).ready(function ($) {
 	// COUNTDOWN - shows zeros once the date has passed (archived years)
 	var $cd = $('#countdown');
 	if ($cd.length) {
-		var m = String($cd.data('until') || '').match(/(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2})(?::(\d{2}))?)?/);
-		var until = m ? new Date(+m[1], +m[2] - 1, +m[3], +(m[4] || 0), +(m[5] || 0), +(m[6] || 0)) : new Date();
+		// data-until="2027-09-03T09:00:00+03:00" (offset optional; without it the visitor's local time is used)
+		var m = String($cd.data('until') || '').match(/(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}):(\d{2})(?::(\d{2}))?)?\s*(?:([+-])(\d{2}):?(\d{2}))?/);
+		var until = new Date();
+		if (m) {
+			var utc = Date.UTC(+m[1], +m[2] - 1, +m[3], +(m[4] || 0), +(m[5] || 0), +(m[6] || 0));
+			if (m[7]) {
+				var off = (+m[8] * 60 + +m[9]) * (m[7] === '-' ? -1 : 1);
+				until = new Date(utc - off * 60000);
+			} else {
+				until = new Date(+m[1], +m[2] - 1, +m[3], +(m[4] || 0), +(m[5] || 0), +(m[6] || 0));
+			}
+		}
 		$cd.countdown({ until: until, format: 'DHMS' });
 	}
 

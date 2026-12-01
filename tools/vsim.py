@@ -326,7 +326,10 @@ def cmd_new_year(a):
     m = re.match(r'(\d{4}-\d{2}-\d{2})[ T](\d{1,2}):(\d{2})$', cd.strip())
     if not m:
         fail('countdown must look like "2027-09-08 09:00", got %r' % cd)
-    until = '%sT%02d:%s:00' % (m.group(1), int(m.group(2)), m.group(3))
+    tz = str(cfg.get('timezone') or '+03:00').strip()
+    if not re.match(r'^[+-]\d{2}:\d{2}$', tz):
+        fail('timezone must look like "+03:00", got %r' % tz)
+    until = '%sT%02d:%s:00%s' % (m.group(1), int(m.group(2)), m.group(3), tz)
     s, n = re.subn(r'(<div id="countdown" data-until=")[^"]*(")', lambda mm: mm.group(1) + until + mm.group(2), s)
     if not n:
         fail('countdown element not found in index.html')
