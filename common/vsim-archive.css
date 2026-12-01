@@ -1,0 +1,22 @@
+/* VSIM shared components (archive strip, playlist button, map) */
+.vsim-archive a, .vsim-archive .vsim-archive-current { display: inline-block; margin: 0 0.25em; }
+.vsim-archive .vsim-archive-current { font-weight: bold; text-decoration: underline; }
+
+[data-vsim="playlist"] { margin: 12px 0; text-align: center; }
+.vsim-playlist-btn {
+  display: inline-block;
+  padding: 8px 18px;
+  border: 2px solid currentColor;
+  border-radius: 4px;
+  color: inherit;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.vsim-playlist-btn:hover, .vsim-playlist-btn:focus { opacity: 0.8; text-decoration: none; color: inherit; }
+#top .vsim-playlist-btn { color: #fff; }
+
+[data-vsim="map"] { position: relative; }
+.vsim-map { display: block; width: 100%; height: 100%; min-height: 300px; border: 0; }

@@ -35,6 +35,7 @@
         <link rel="shortcut icon" href="img/favicon.ico">
 
 
+		<link rel="stylesheet" href="/common/vsim-archive.css">
 	</head>
 
 	<body>
@@ -73,7 +74,7 @@
                 <li><a data-scroll href="#venue">Контакти</a></li>
 				<li><a data-scroll href="#archive">Архив</a></li>
                 <li><a data-scroll href="http://bit.ly/vsim-conf">Заявка</a></li>
-                <li><a data-scroll href="http://vsim-conf.info/en/">English</a></li>				
+                <li><a data-scroll href="en/index.html">English</a></li>				
               </ul>
             </div><!-- /.navbar-collapse -->
           </div>
@@ -93,6 +94,7 @@
                         </div>
                         
                         <div class="col-md-4 col-lg-4 col-md-offset-4 text-center">
+                            <div data-vsim="playlist" data-label="&#9654; Видеозаписи в YouTube"></div>
                             <div id="countdown"></div>
                         </div>
 <!--                    
@@ -399,6 +401,7 @@
             	<div class="row">
                 	<div class="col-lg-10 col-lg-offset-1">
                     	<h2 class="uppercase text-center">Програма</h2>
+						<div data-vsim="playlist" data-label="&#9654; Видеозаписи в YouTube"></div>
                         
                         <div id="days" class="owl-carousel">
                         	<div class="item uppercase">
@@ -482,8 +485,7 @@
 											<br>
 											Свалете следните данни: (<a href="https://gitlab.com/datasciencesociety/case_nsi/tree/master/data">https://gitlab.com/datasciencesociety/case_nsi/tree/master/data</a>)<br>
 											Молим всички участници да попълнат кратка анкета за уъркшопа на следния адрес: <a href="https://goo.gl/forms/tcMeSbaUFvOf7YLs1">https://goo.gl/forms/tcMeSbaUFvOf7YLs1</a><br>
-											<br>
-											Материалите от уъркшопа може <a href="http://vsim-conf.info/doctoral_workshop.rar">да свалите от тук...</a></p>
+											<br></p>
                                             <span class="name">Конферентна зала</span>
 											</div>
 									</div>
@@ -955,7 +957,7 @@
         <section id="contact">
         	
              <!-- map -->
-            <div id="gmap_canvas"></div>
+            <div id="gmap_canvas" data-vsim="map"></div>
             
             <div class="container">
             	<div class="row">
@@ -963,7 +965,7 @@
                     	<div class="contact">
                         		<h2 class="uppercase">Настаняване</h2>
 								<p>Заседанията на конференцията и социалната програма <br>
-								се провеждат в<a href="http://maps.google.com/mapsq=42.643418,27.679839&t=h&sll=42.643421,27.67982&sspn=0,0&hl=bg&ie=UTF8&ll=42.643398,27.679828&spn=0.00178,0.003428&z=18&iwloc=A"> Учебно – оздравителна база на УНСС</a> в Равда.<br>
+								се провеждат в<a href="https://maps.google.com/?q=42.643418,27.679839"> Учебно – оздравителна база на УНСС</a> в Равда.<br>
 								За улеснение на участниците, предоставяме контакти на <br>
 								няколко хотела, намиращи се в близост, като разбира се <br>
 								всеки свободно организира своето настаняване.<br>
@@ -1183,7 +1185,7 @@
 				<div class="container">
 					<div class="col-lg-10 col-lg-offset-1">
 						<div class="item text-left">
-									<h4 class="uppercase">Архив:<a href="http://vsim-conf.info/2016/"> 2016</a><a href="http://vsim-conf.info/2015/"> 2015</a><a href="http://vsim-conf.info/2014/"> 2014</a><a href="http://vsim-conf.info/2013/"> 2013</a><a href="http://vsim-conf.info/2012/"> 2012</a><a href="http://vsim-conf.info/2011/"> 2011</a><a href="http://vsim-conf.info/2010/"> 2010</a><a href="http://vsim-conf.info/2009/"> 2009</a><a href="http://vsim-conf.info/2008/"> 2008</a></h4>
+									<div data-vsim="archive" data-label="Архив:"></div>
 						</div>
 					</div>
 				</div>
@@ -1193,7 +1195,6 @@
 		<!-- modernizr -->
         <script src="js/modernizr.custom.00695.js"></script>
     	<script src="js/jquery-1.11.0.min.js"></script>
-        <script type="text/javascript" src="http://maps.google.com/maps/api/js?sensor=false"></script>
         <script src="js/bootstrap.min.js"></script>
         <script src="js/jquery.countdown.js"></script>
         <script src="js/owl.carousel.min.js"></script>
@@ -1217,5 +1218,7 @@
 
 		</script>
 
-		</body>
+			<script src="/common/vsim-years.js"></script>
+		<script src="/common/vsim-archive.js"></script>
+	</body>
 </html>

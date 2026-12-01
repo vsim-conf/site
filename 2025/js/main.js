@@ -16,7 +16,7 @@ jQuery(document).ready(function($) {
 	//COUNTDOWN TIMER
 	var newYear = new Date(); 
     newYear = new Date(newYear.getFullYear() + 1, 1 - 1, 1); 
-    $('#countdown').countdown({until: new Date(2025, 9-1, 9, 9, 0, 0)}); // enter event day
+    $('#countdown').countdown({until: new Date(2025, 9-1, 9, 9, 0, 0), format: 'DHMS'}); // enter event day
     
     $('#removeCountdown').toggle(
         function() {
@@ -237,29 +237,6 @@ $(window).load(function(){
 	};
 	
 
-	//GOOGLE MAP
-	function init_map() {
-    var myOptions = {
-        zoom: 17,
-        center: new google.maps.LatLng(42.643400, 27.677751), //change the coordinates
-        mapTypeId: google.maps.MapTypeId.ROADMAP,
-		scrollwheel: false,
-		styles: [{featureType:'all',stylers:[{saturation:-100},{gamma:0.50}]}]
-    };
-    map = new google.maps.Map(document.getElementById("gmap_canvas"), myOptions);
-    marker = new google.maps.Marker({
-        map: map,
-        position: new google.maps.LatLng(42.643400, 27.679751) //change the coordinates
-    });
-    infowindow = new google.maps.InfoWindow({
-        content: "<b>UNWE Study & Relaxation Center</b><br/>2 Kraybrezhna Street,<br/> Ravda, Bulgaria"  //add your address
-    });
-    google.maps.event.addListener(marker, "click", function () {
-        infowindow.open(map, marker);
-    });
-    infowindow.open(map, marker);
-	}
-	google.maps.event.addDomListener(window, 'load', init_map);
 	
 
 	
