@@ -21,6 +21,6 @@ Vanguard Scientific Instruments in Management – https://vsim-conf.info (GitHub
 2. **Publish the program.** Fill in `config/program.csv` (format described in `config/program.yml`), then **Actions → Publish program → Run workflow**. Review and merge. Later small changes are made by hand in `index.html`.
 3. **After the conference:** add the playlist URL to the year's line in `common/vsim-years.js`.
 
-The Actions need *Settings → Actions → General → Allow GitHub Actions to create and approve pull requests*.
+Each Action opens a pull request. If GitHub does not allow Actions to open pull requests in this organization, the run still pushes a branch and shows a link to open the pull request yourself (or enable it: organization *vsim-conf* → Settings → Actions → General → Workflow permissions → "Allow GitHub Actions to create and approve pull requests", then the same in the repository settings).
 
 Everything else (committee, organizers, topics, contacts, bank details, posters) is edited by hand in `index.html` / `posters.html`.

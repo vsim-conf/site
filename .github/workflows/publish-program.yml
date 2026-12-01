@@ -33,4 +33,5 @@ jobs:
           git add -A
           git commit -m "Publish program from config/program.csv"
           git push origin "$BRANCH"
-          gh pr create --title "Publish program" --body "Created by the *Publish program* action from \`config/program.csv\`." --base "${{ github.ref_name }}" --head "$BRANCH"
+          gh pr create --title "Publish program" --body "Created by the *Publish program* action from \`config/program.csv\`." --base "${{ github.ref_name }}" --head "$BRANCH" \
+            || echo "::notice title=Open the pull request yourself::Branch $BRANCH was pushed. Open https://github.com/${{ github.repository }}/compare/${{ github.ref_name }}...$BRANCH?expand=1 and click 'Create pull request'."

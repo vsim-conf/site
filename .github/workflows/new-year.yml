@@ -34,4 +34,5 @@ jobs:
           git add -A
           git commit -m "Start VSIM $YEAR: archive previous year, new site from config/new-year.yml"
           git push origin "$BRANCH"
-          gh pr create --title "Start VSIM $YEAR" --body "Created by the *Start new conference year* action from \`config/new-year.yml\`. Check the preview of the files, then merge to publish." --base "${{ github.ref_name }}" --head "$BRANCH"
+          gh pr create --title "Start VSIM $YEAR" --body "Created by the *Start new conference year* action from \`config/new-year.yml\`. Check the preview of the files, then merge to publish." --base "${{ github.ref_name }}" --head "$BRANCH" \
+            || echo "::notice title=Open the pull request yourself::Branch $BRANCH was pushed. Open https://github.com/${{ github.repository }}/compare/${{ github.ref_name }}...$BRANCH?expand=1 and click 'Create pull request'."
